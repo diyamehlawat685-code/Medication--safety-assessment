@@ -1,0 +1,15 @@
+# Raw intermediate DDInter files
+ddinter_data/ddinter_downloads_code_*.csv
+ddinter_data/ddinter_cleaned.csv
+ddinter_data/ddinter_labeled.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,1744 @@
+Drug_A,Drug_B,Risk_Label,report_count,serious_ratio,suspect_involved_count,both_suspect_count,interacting_role_involved_count
+Paclitaxel,Dexamethasone,Moderate,3,1.0,2,0,0
+Dexamethasone,Fentanyl,High,2,1.0,0,0,0
+Diphenhydramine,Fentanyl,Moderate,1,1.0,1,1,0
+Fentanyl,Hydrocodone,High,2,1.0,0,0,0
+Promethazine,Fentanyl,Moderate,3,1.0,1,1,0
+Lidocaine,Clonidine,Low,1,1.0,0,0,0
+Lidocaine,Dexamethasone,Low,3,1.0,0,0,0
+Lidocaine,Diazepam,Moderate,1,1.0,0,0,0
+Lidocaine,Lorazepam,Moderate,1,1.0,0,0,0
+Lidocaine,Metoprolol,Moderate,1,1.0,0,0,0
+Lidocaine,Mexiletine,Moderate,1,0.0,1,1,0
+Lidocaine,Nadolol,Moderate,1,1.0,0,0,0
+Lidocaine,Omeprazole,Low,4,1.0,0,0,0
+Lidocaine,Phenobarbital,Low,1,0.0,0,0,0
+Lidocaine,Prilocaine,High,1,1.0,0,0,0
+Lidocaine,Rocuronium,Moderate,1,1.0,1,1,0
+Lidocaine,Sirolimus,Moderate,1,1.0,1,0,0
+Lidocaine,Tramadol,High,1,1.0,0,0,0
+Methylergometrine,Phenylephrine,High,1,1.0,1,1,0
+Metoclopramide,Chlorpheniramine,Moderate,3,1.0,0,0,0
+Oxytocin,Phenylephrine,Moderate,1,1.0,1,1,0
+Nicotine,Caffeine,Low,1,1.0,1,1,0
+Codeine,Amitriptyline,Moderate,1,1.0,0,0,0
+Codeine,Amlodipine,Moderate,2,1.0,0,0,0
+Bisoprolol,Codeine,Moderate,4,1.0,0,0,0
+Codeine,Felodipine,Moderate,3,1.0,0,0,0
+Codeine,Fluoxetine,Moderate,1,1.0,1,0,0
+Codeine,Furosemide,Moderate,2,1.0,1,0,0
+Codeine,Gabapentin,High,1,1.0,1,0,0
+Codeine,Hydrocodone,High,1,0.0,1,1,0
+Codeine,Hydromorphone,High,1,1.0,0,0,0
+Codeine,Hydroxychloroquine,Moderate,1,1.0,0,0,0
+Codeine,Irbesartan,Moderate,2,1.0,0,0,0
+Codeine,Isosorbide mononitrate,Moderate,1,1.0,0,0,0
+Lisinopril,Codeine,Moderate,1,1.0,0,0,0
+Lorazepam,Codeine,High,1,1.0,0,0,0
+Losartan,Codeine,Moderate,1,1.0,1,0,0
+Morphine,Codeine,High,2,1.0,0,0,0
+Perindopril,Codeine,Moderate,1,1.0,0,0,0
+Phenytoin,Codeine,Moderate,1,0.0,1,1,0
+Sertraline,Codeine,Moderate,1,1.0,0,0,0
+Ticagrelor,Codeine,Moderate,1,1.0,0,0,0
+Trazodone,Codeine,Moderate,1,1.0,1,0,0
+Salbutamol,Tramadol,Moderate,4,1.0,3,0,1
+Tramadol,Cetirizine,Moderate,2,1.0,1,1,0
+Tramadol,Diphenhydramine,Moderate,1,1.0,0,0,0
+Tramadol,Hydrocodone,High,2,1.0,0,0,0
+Meclizine,Tramadol,Moderate,1,0.0,0,0,0
+Acetazolamide,Prednisolone,Moderate,1,1.0,1,0,0
+Famotidine,Ibuprofen,Low,2,1.0,0,0,0
+Aclidinium,Cyclizine,Moderate,1,1.0,1,0,0
+Salbutamol,Formoterol,Moderate,4,1.0,0,0,0
+Budesonide,Formoterol,Low,3,1.0,0,0,0
+Metoprolol,Formoterol,Moderate,1,1.0,0,0,0
+Prednisolone,Formoterol,Low,3,1.0,0,0,0
+Quinine,Formoterol,Moderate,4,1.0,0,0,0
+Nifedipine,Dexamethasone,Moderate,1,1.0,1,0,0
+Nifedipine,Hydrocortisone,Moderate,2,1.0,1,1,0
+Prednisolone,Adalimumab,High,1,1.0,1,0,0
+Methylphenidate,Promethazine,Moderate,1,1.0,0,0,0
+Digoxin,Epinephrine,Moderate,1,1.0,0,0,0
+Amlodipine,Ibuprofen,Moderate,4,1.0,0,0,0
+Ibuprofen,Anagrelide,Moderate,2,0.0,0,0,0
+Acetylsalicylic acid,Ibuprofen,High,1,0.0,0,0,0
+Atenolol,Ibuprofen,Moderate,4,0.5,0,0,0
+Benazepril,Ibuprofen,Moderate,1,1.0,0,0,0
+Betamethasone,Ibuprofen,Moderate,1,1.0,0,0,0
+Carvedilol,Ibuprofen,Moderate,1,1.0,0,0,0
+Ciprofloxacin,Ibuprofen,Moderate,4,1.0,0,0,0
+Citalopram,Ibuprofen,Moderate,4,1.0,2,1,0
+Dexamethasone,Ibuprofen,Moderate,2,1.0,1,1,1
+Diclofenac,Ibuprofen,Moderate,2,1.0,1,1,0
+Everolimus,Ibuprofen,High,1,1.0,1,0,0
+Felodipine,Ibuprofen,Moderate,1,0.0,0,0,0
+Fluoxetine,Ibuprofen,Moderate,2,0.0,1,0,0
+Furosemide,Ibuprofen,Moderate,3,0.3333,0,0,0
+Hydrochlorothiazide,Ibuprofen,Moderate,2,0.5,0,0,0
+Ketoprofen,Ibuprofen,Moderate,2,1.0,2,1,0
+Labetalol,Ibuprofen,Moderate,1,0.0,1,0,0
+Lisinopril,Ibuprofen,Moderate,7,0.4286,1,1,0
+Losartan,Ibuprofen,Moderate,2,0.5,1,0,1
+Magnesium hydroxide,Ibuprofen,Low,2,1.0,0,0,0
+Meloxicam,Ibuprofen,Moderate,3,1.0,1,1,1
+Metformin,Ibuprofen,Moderate,2,0.5,0,0,0
+Methotrexate,Ibuprofen,High,7,0.8571,0,0,1
+Metoprolol,Ibuprofen,Moderate,2,0.0,0,0,0
+Moxifloxacin,Ibuprofen,Moderate,1,1.0,1,0,0
+Naproxen,Ibuprofen,Moderate,1,0.0,0,0,0
+Nimodipine,Ibuprofen,Moderate,1,0.0,1,1,0
+Oxaliplatin,Ibuprofen,Moderate,1,1.0,1,0,0
+Oxaprozin,Ibuprofen,Moderate,1,1.0,1,1,0
+Phenytoin,Ibuprofen,Low,1,0.0,1,1,0
+Potassium chloride,Ibuprofen,Moderate,2,1.0,0,0,0
+Prednisolone,Ibuprofen,Moderate,3,0.6667,1,0,1
+Prednisone,Ibuprofen,Moderate,5,0.6,2,1,0
+Ritonavir,Ibuprofen,Low,1,1.0,1,0,0
+Sertraline,Ibuprofen,Moderate,1,0.0,0,0,0
+Spironolactone,Ibuprofen,Moderate,5,0.8,0,0,1
+Vancomycin,Ibuprofen,Moderate,2,1.0,0,0,0
+Warfarin,Ibuprofen,High,1,1.0,0,0,0
+Amlodipine,Hydrocortisone,Moderate,2,1.0,1,1,0
+Arsenic trioxide,Hydrocortisone,High,1,1.0,1,0,0
+Calcium carbonate,Hydrocortisone,Low,1,1.0,0,0,0
+Carvedilol,Hydrocortisone,Moderate,1,0.0,0,0,0
+Clonidine,Hydrocortisone,Moderate,1,1.0,0,0,0
+Digoxin,Hydrocortisone,Moderate,1,1.0,1,0,0
+Efavirenz,Hydrocortisone,Moderate,1,1.0,0,0,1
+Enalapril,Hydrocortisone,Moderate,1,1.0,0,0,0
+Estradiol,Hydrocortisone,Moderate,1,1.0,0,0,0
+Fluconazole,Hydrocortisone,Moderate,3,1.0,2,0,0
+Hydralazine,Hydrocortisone,Moderate,1,1.0,1,1,0
+Hydrochlorothiazide,Hydrocortisone,Moderate,2,1.0,1,0,0
+Hydrocortisone,Isoniazid,Low,1,1.0,0,0,1
+Ketoconazole,Hydrocortisone,Moderate,1,1.0,1,1,0
+Lactulose,Hydrocortisone,Moderate,1,1.0,0,0,0
+Levosalbutamol,Hydrocortisone,Low,1,1.0,0,0,0
+Levofloxacin,Hydrocortisone,High,1,1.0,0,0,0
+Lisinopril,Hydrocortisone,Moderate,1,1.0,0,0,0
+Losartan,Hydrocortisone,Moderate,2,1.0,0,0,0
+Magnesium sulfate,Hydrocortisone,Moderate,1,1.0,0,0,0
+Metformin,Hydrocortisone,Moderate,1,1.0,0,0,0
+Methotrexate,Hydrocortisone,Moderate,1,1.0,1,0,0
+Methyldopa,Hydrocortisone,Moderate,1,1.0,1,1,0
+Metolazone,Hydrocortisone,Moderate,1,1.0,0,0,0
+Metoprolol,Hydrocortisone,Moderate,3,1.0,1,0,0
+Moxifloxacin,Hydrocortisone,High,1,1.0,0,0,0
+Naproxen,Hydrocortisone,Moderate,1,1.0,0,0,0
+Nicardipine,Hydrocortisone,Moderate,1,1.0,1,1,0
+Rifampicin,Hydrocortisone,Moderate,1,1.0,0,0,1
+Rocuronium,Hydrocortisone,Moderate,1,1.0,1,1,0
+Roflumilast,Hydrocortisone,Moderate,1,1.0,0,0,0
+Sirolimus,Hydrocortisone,Moderate,1,1.0,0,0,0
+Spironolactone,Hydrocortisone,Moderate,1,1.0,0,0,0
+Telmisartan,Hydrocortisone,Moderate,1,1.0,1,1,0
+Voriconazole,Hydrocortisone,Moderate,1,1.0,1,0,0
+Zinc sulfate,Hydrocortisone,Low,1,1.0,0,0,0
+Loratadine,Diltiazem,Moderate,2,1.0,0,0,0
+Loratadine,Efavirenz,Moderate,1,1.0,1,0,0
+Salbutamol,Bisoprolol,Moderate,2,1.0,0,0,0
+Salbutamol,Budesonide,Low,3,1.0,0,0,0
+Salbutamol,Bumetanide,Moderate,1,1.0,1,1,0
+Salbutamol,Ciclesonide,Low,1,1.0,0,0,0
+Salbutamol,Ciprofloxacin,Moderate,1,1.0,0,0,0
+Salbutamol,Citalopram,Moderate,1,1.0,0,0,0
+Salbutamol,Doxorubicin,Moderate,1,1.0,1,0,0
+Salbutamol,Fluoxetine,Moderate,7,1.0,5,0,2
+Salbutamol,Furosemide,Moderate,1,1.0,0,0,0
+Linagliptin,Salbutamol,Moderate,1,1.0,0,0,0
+Loperamide,Salbutamol,Moderate,1,1.0,0,0,0
+Metformin,Salbutamol,Moderate,3,1.0,0,0,0
+Metoprolol,Salbutamol,Moderate,2,1.0,0,0,0
+Olanzapine,Salbutamol,Moderate,1,1.0,0,0,0
+Ondansetron,Salbutamol,Moderate,2,1.0,0,0,0
+Prednisolone,Salbutamol,Low,4,1.0,0,0,0
+Prochlorperazine,Salbutamol,Moderate,1,1.0,0,0,0
+Promethazine,Salbutamol,Moderate,1,1.0,0,0,0
+Quinine,Salbutamol,Moderate,4,1.0,0,0,0
+Risperidone,Salbutamol,Moderate,1,1.0,0,0,0
+Salbutamol,Trazodone,Moderate,2,1.0,0,0,0
+Diphenhydramine,Ethanol,Moderate,1,1.0,1,1,0
+Betamethasone,Furosemide,Moderate,1,1.0,1,0,0
+Diphenhydramine,Furosemide,Moderate,2,1.0,0,0,0
+Diphenhydramine,Gabapentin,Moderate,1,0.0,0,0,0
+Dexamethasone,Hydrochlorothiazide,Moderate,3,1.0,1,0,0
+Hydrochlorothiazide,Hydrocodone,Moderate,2,0.0,0,0,0
+Cetirizine,Amitriptyline,Moderate,1,1.0,0,0,0
+Cetirizine,Diphenhydramine,Moderate,1,1.0,0,0,0
+Cetirizine,Fluoxetine,Moderate,1,1.0,1,1,0
+Cetirizine,Hydrocodone,Moderate,1,0.0,0,0,0
+Cetirizine,Hydroxyzine,Moderate,2,1.0,2,2,0
+Metoclopramide,Cetirizine,Moderate,1,1.0,0,0,0
+Quetiapine,Cetirizine,Moderate,1,1.0,1,1,0
+Temazepam,Cetirizine,Moderate,1,0.0,0,0,0
+Topiramate,Cetirizine,Moderate,1,1.0,1,1,0
+Trazodone,Cetirizine,Moderate,1,0.0,0,0,0
+Zolpidem,Cetirizine,Moderate,1,1.0,1,1,0
+Allopurinol,Aminophylline,Low,1,1.0,0,0,0
+Metformin,Dexamethasone,Moderate,3,1.0,0,0,0
+Metformin,Prednisolone,Moderate,1,1.0,0,0,0
+Alprazolam,Diphenhydramine,Moderate,2,1.0,1,1,0
+Alprazolam,Hydrocodone,High,2,1.0,1,0,0
+Prednisolone,Alprazolam,Low,1,1.0,0,0,0
+Promethazine,Alprazolam,Moderate,5,1.0,0,0,0
+Promethazine,Amiloride,Moderate,1,0.0,0,0,0
+Diphenhydramine,Amiodarone,Moderate,2,1.0,0,0,0
+Amiodarone,Hydrocodone,High,4,0.5,0,0,0
+Montelukast,Amiodarone,Moderate,1,1.0,0,0,0
+Promethazine,Amiodarone,High,1,1.0,0,0,0
+Amitriptyline,Hydrocodone,Moderate,1,0.0,0,0,0
+Levocetirizine,Amitriptyline,Moderate,1,1.0,0,0,0
+Promethazine,Amitriptyline,Moderate,2,1.0,1,0,0
+Dexamethasone,Amlodipine,Moderate,3,1.0,1,0,0
+Amlodipine,Hydrocodone,Moderate,4,0.5,0,0,0
+Pentoxifylline,Amlodipine,Moderate,6,0.8333,0,0,0
+Prednisolone,Amlodipine,Moderate,4,1.0,1,0,0
+Promethazine,Amlodipine,Moderate,2,1.0,0,0,0
+Propofol,Hydrocodone,Moderate,1,1.0,0,0,0
+Montelukast,Fenofibrate,Moderate,1,1.0,0,0,0
+Homatropine,Hydrocodone,Moderate,1,0.0,0,0,0
+Atenolol,Hydrocodone,Moderate,1,0.0,0,0,0
+Bumetanide,Hydrocodone,Moderate,1,1.0,0,0,0
+Carisoprodol,Hydrocodone,High,1,1.0,0,0,0
+Clonazepam,Hydrocodone,High,1,0.0,0,0,0
+Diazepam,Hydrocodone,High,1,0.0,0,0,0
+Diltiazem,Hydrocodone,High,1,1.0,0,0,0
+Dronabinol,Hydrocodone,Moderate,1,0.0,0,0,0
+Dronedarone,Hydrocodone,High,1,1.0,0,0,0
+Furosemide,Hydrocodone,Moderate,5,0.6,0,0,0
+Gabapentin,Hydrocodone,High,5,0.2,0,0,0
+Hydrocodone,Hydromorphone,High,1,1.0,0,0,0
+Lisinopril,Hydrocodone,Moderate,5,0.6,0,0,0
+Lorazepam,Hydrocodone,High,2,1.0,0,0,0
+Losartan,Hydrocodone,Moderate,5,0.6,0,0,0
+Meclizine,Hydrocodone,Moderate,1,1.0,0,0,0
+Metoclopramide,Hydrocodone,Moderate,1,1.0,0,0,0
+Metoprolol,Hydrocodone,Moderate,3,0.0,0,0,0
+Morphine,Hydrocodone,High,1,0.0,0,0,0
+Nitroglycerin,Hydrocodone,Moderate,2,1.0,0,0,0
+Ondansetron,Hydrocodone,Moderate,2,0.5,0,0,0
+Oxycodone,Hydrocodone,High,2,1.0,0,0,0
+Promethazine,Hydrocodone,Moderate,2,1.0,0,0,0
+Quetiapine,Hydrocodone,High,1,1.0,0,0,0
+Sertraline,Hydrocodone,Moderate,1,0.0,0,0,0
+Sotalol,Hydrocodone,Moderate,1,0.0,0,0,0
+Spironolactone,Hydrocodone,Moderate,1,0.0,0,0,0
+Temazepam,Hydrocodone,High,2,0.0,0,0,0
+Terazosin,Hydrocodone,Moderate,1,0.0,0,0,0
+Tizanidine,Hydrocodone,High,1,1.0,0,0,0
+Trazodone,Hydrocodone,Moderate,1,1.0,0,0,0
+Zolpidem,Hydrocodone,High,1,1.0,0,0,0
+Aprepitant,Dexamethasone,Moderate,7,1.0,0,0,0
+Aripiprazole,Promethazine,Moderate,1,1.0,0,0,0
+Lisinopril,Triamcinolone,Moderate,1,0.0,0,0,0
+Morphine,Cyclizine,Moderate,1,1.0,0,0,0
+Morphine,Diphenhydramine,Moderate,1,1.0,0,0,0
+Acetylsalicylic acid,Dexamethasone,Moderate,1,1.0,1,0,0
+Prednisolone,Acetylsalicylic acid,Moderate,2,1.0,1,0,0
+Atenolol,Dexamethasone,Moderate,1,1.0,0,0,0
+Atenolol,Prednisolone,Moderate,1,1.0,1,0,0
+Atenolol,Promethazine,Moderate,1,1.0,0,0,0
+Atorvastatin,Dexamethasone,Moderate,3,1.0,0,0,0
+Promethazine,Azithromycin,Moderate,1,1.0,0,0,0
+Promethazine,Baclofen,Moderate,1,0.0,0,0,0
+Bisacodyl,Dexamethasone,Moderate,2,1.0,0,0,0
+Bisoprolol,Dexamethasone,Moderate,1,1.0,1,0,0
+Bortezomib,Dexamethasone,Low,2,1.0,1,0,0
+Carvedilol,Dexamethasone,Moderate,1,1.0,0,0,0
+Ciprofloxacin,Dexamethasone,High,3,1.0,0,0,0
+Cisplatin,Dexamethasone,Moderate,13,1.0,9,3,0
+Clonidine,Dexamethasone,Moderate,1,1.0,1,0,0
+Crizotinib,Dexamethasone,Moderate,2,1.0,1,1,0
+Cyclosporine,Dexamethasone,Moderate,1,1.0,1,1,0
+Daclatasvir,Dexamethasone,High,1,1.0,1,0,0
+Dexamethasone,Diazepam,Low,5,1.0,2,2,1
+Dexamethasone,Digoxin,Moderate,1,1.0,0,0,0
+Dexamethasone,Docetaxel,Low,4,1.0,3,0,0
+Dexamethasone,Doxazosin,Moderate,1,1.0,1,0,0
+Dexamethasone,Doxorubicin,Moderate,2,1.0,2,1,0
+Dexamethasone,Enalapril,Moderate,1,1.0,0,0,0
+Dexamethasone,Fluconazole,Moderate,1,1.0,0,0,0
+Dexamethasone,Furosemide,Moderate,3,1.0,1,0,0
+Dexamethasone,Glipizide,Moderate,2,1.0,1,0,0
+Dexamethasone,Irinotecan,Moderate,2,1.0,2,0,0
+Dexamethasone,Itraconazole,Moderate,1,1.0,0,0,0
+Lactulose,Dexamethasone,Moderate,2,1.0,0,0,0
+Levofloxacin,Dexamethasone,High,1,1.0,0,0,0
+Magnesium oxide,Dexamethasone,Low,1,1.0,0,0,0
+Methotrexate,Dexamethasone,Moderate,5,1.0,5,3,0
+Metolazone,Dexamethasone,Moderate,1,1.0,0,0,0
+Midazolam,Dexamethasone,Low,1,1.0,0,0,0
+Nadolol,Dexamethasone,Moderate,1,1.0,0,0,0
+Naproxen,Dexamethasone,Moderate,2,1.0,0,0,0
+Oxycodone,Dexamethasone,High,4,1.0,1,0,0
+Quetiapine,Dexamethasone,Moderate,2,1.0,0,0,0
+Ramipril,Dexamethasone,Moderate,2,1.0,0,0,0
+Rocuronium,Dexamethasone,Moderate,1,1.0,0,0,0
+Sodium bicarbonate,Dexamethasone,Low,1,1.0,0,0,0
+Spironolactone,Dexamethasone,Moderate,2,1.0,0,0,0
+Thalidomide,Dexamethasone,High,5,1.0,4,2,0
+Tolbutamide,Dexamethasone,Moderate,1,1.0,0,0,0
+Valsartan,Dexamethasone,Moderate,1,1.0,0,0,0
+Vincristine,Dexamethasone,Moderate,6,1.0,5,4,0
+Warfarin,Dexamethasone,Moderate,2,1.0,0,0,0
+Betamethasone,Ciprofloxacin,High,1,1.0,0,0,0
+Betamethasone,Itraconazole,Moderate,1,1.0,1,0,0
+Levofloxacin,Betamethasone,High,1,1.0,1,0,0
+Losartan,Betamethasone,Moderate,1,1.0,0,0,0
+Methotrexate,Betamethasone,Moderate,1,1.0,0,0,0
+Prednisolone,Bisacodyl,Moderate,1,1.0,0,0,0
+Prednisolone,Bisoprolol,Moderate,1,1.0,0,0,0
+Prednisolone,Bosentan,Moderate,2,1.0,2,1,0
+Promethazine,Bromocriptine,Moderate,1,1.0,0,0,0
+Budesonide,Carvedilol,Moderate,1,1.0,0,0,0
+Budesonide,Ciprofloxacin,Moderate,1,1.0,0,0,0
+Budesonide,Clonidine,Moderate,1,1.0,0,0,0
+Budesonide,Clotrimazole,Moderate,1,1.0,0,0,0
+Budesonide,Diltiazem,Moderate,3,1.0,0,0,0
+Budesonide,Fluconazole,Moderate,3,1.0,0,0,0
+Ketoprofen,Budesonide,Moderate,3,1.0,0,0,0
+Lisinopril,Budesonide,Moderate,2,1.0,0,0,0
+Meloxicam,Budesonide,Moderate,1,1.0,0,0,0
+Ramipril,Budesonide,Moderate,3,1.0,0,0,0
+Terbutaline,Budesonide,Low,2,1.0,2,2,0
+Warfarin,Budesonide,Moderate,3,1.0,1,0,3
+Prednisolone,Bumetanide,Moderate,1,1.0,1,0,0
+Promethazine,Bumetanide,Moderate,1,1.0,0,0,0
+Prednisolone,Diltiazem,Moderate,2,1.0,0,0,0
+Promethazine,Diltiazem,Moderate,1,1.0,0,0,0
+Theophylline,Diltiazem,Moderate,1,1.0,0,0,0
+Promethazine,Carisoprodol,Moderate,1,1.0,1,1,0
+Prednisolone,Spironolactone,Moderate,1,1.0,1,0,0
+Carvedilol,Diphenhydramine,Moderate,2,1.0,0,0,0
+Carvedilol,Flurbiprofen,Moderate,1,1.0,0,0,0
+Carvedilol,Hydrocodone,Moderate,2,1.0,0,0,0
+Promethazine,Carvedilol,Moderate,1,1.0,0,0,0
+Theophylline,Carvedilol,High,1,1.0,0,0,0
+Prednisolone,Celecoxib,Moderate,3,1.0,0,0,0
+Promethazine,Chlorthalidone,Moderate,1,1.0,0,0,0
+Cilostazol,Isoprenaline,Moderate,1,1.0,0,0,0
+Prednisolone,Ciprofloxacin,High,1,1.0,0,0,0
+Promethazine,Ciprofloxacin,Moderate,1,1.0,0,0,0
+Prednisolone,Cisplatin,Moderate,1,1.0,1,0,0
+Citalopram,Diphenhydramine,Moderate,1,1.0,0,0,0
+Promethazine,Citalopram,High,2,1.0,0,0,0
+Meclizine,Clonazepam,Moderate,1,0.0,0,0,0
+Promethazine,Clonazepam,Moderate,2,1.0,0,0,0
+Promethazine,Clonidine,Moderate,1,0.0,0,0,0
+Pentoxifylline,Clopidogrel,Moderate,5,1.0,0,0,0
+Clozapine,Diphenhydramine,Moderate,1,1.0,1,0,0
+Dexmedetomidine,Hydrocodone,Moderate,1,1.0,1,0,0
+Lamotrigine,Hydrocodone,Moderate,1,1.0,0,0,0
+Tamsulosin,Hydrocodone,Moderate,2,1.0,0,0,0
+Valsartan,Hydrocodone,Moderate,1,0.0,0,0,0
+Prochlorperazine,Diphenhydramine,Moderate,1,1.0,0,0,0
+Prochlorperazine,Tiotropium,Moderate,1,0.0,0,0,0
+Promethazine,Verapamil,Moderate,1,1.0,0,0,0
+Mercaptopurine,Cyclophosphamide,Moderate,1,1.0,1,1,0
+Prednisolone,Cyclosporine,Moderate,5,1.0,4,3,0
+Promethazine,Doxepin,Moderate,1,1.0,0,0,0
+Promethazine,Escitalopram,High,1,1.0,0,0,0
+Promethazine,Ipratropium,Moderate,1,1.0,0,0,0
+Labetalol,Promethazine,Moderate,1,1.0,0,0,0
+Methadone,Promethazine,High,1,1.0,1,0,0
+Metoclopramide,Promethazine,High,2,1.0,0,0,0
+Potassium chloride,Promethazine,High,4,0.75,0,0,0
+Meclizine,Diazepam,Moderate,1,1.0,0,0,0
+Prednisolone,Diazepam,Low,2,1.0,2,1,1
+Promethazine,Diazepam,Moderate,2,0.5,0,0,0
+Promethazine,Dicyclomine,Moderate,1,1.0,0,0,0
+Chlorpromazine,Diphenhydramine,Moderate,1,1.0,1,1,0
+Diphenhydramine,Fluoxetine,Moderate,1,1.0,0,0,0
+Diphenhydramine,Haloperidol,Moderate,1,1.0,0,0,0
+Lisinopril,Diphenhydramine,Moderate,3,0.6667,0,0,0
+Lorazepam,Diphenhydramine,Moderate,2,1.0,0,0,0
+Losartan,Diphenhydramine,Moderate,1,1.0,0,0,0
+Metoprolol,Diphenhydramine,Moderate,1,1.0,0,0,0
+Mirtazapine,Diphenhydramine,Moderate,1,1.0,0,0,0
+Oxycodone,Diphenhydramine,Moderate,1,1.0,0,0,0
+Potassium chloride,Diphenhydramine,High,2,1.0,0,0,0
+Promethazine,Diphenhydramine,Moderate,1,0.0,0,0,0
+Sertraline,Diphenhydramine,Moderate,1,1.0,0,0,0
+Solifenacin,Diphenhydramine,Moderate,1,1.0,0,0,0
+Tamsulosin,Diphenhydramine,Moderate,2,0.5,0,0,0
+Temazepam,Diphenhydramine,Moderate,1,1.0,0,0,0
+Trazodone,Diphenhydramine,Moderate,2,1.0,0,0,0
+Zolpidem,Diphenhydramine,Moderate,1,1.0,0,0,0
+Promethazine,Donepezil,Moderate,1,1.0,0,0,0
+Prednisolone,Doxazosin,Moderate,1,1.0,1,0,0
+Promethazine,Duloxetine,Moderate,1,1.0,0,0,0
+Olanzapine,Ipratropium,Moderate,1,1.0,0,0,0
+Promethazine,Tamsulosin,Moderate,2,0.5,0,0,0
+Erythromycin,Fluticasone,Low,1,0.0,0,0,0
+Theophylline,Furosemide,Low,1,1.0,0,0,0
+Metoprolol,Theophylline,High,1,1.0,0,0,0
+Prednisone,Theophylline,Moderate,1,1.0,0,0,0
+Terbinafine,Theophylline,Moderate,1,1.0,0,0,0
+Prednisolone,Enalapril,Moderate,2,1.0,0,0,0
+Oxycodone,Promethazine,Moderate,1,1.0,0,0,0
+Metoprolol,Prednisolone,Moderate,4,1.0,1,0,0
+Prednisolone,Valsartan,Moderate,1,1.0,0,0,0
+Prednisolone,Sodium bicarbonate,Low,1,1.0,0,0,0
+Mercaptopurine,Methotrexate,Low,1,1.0,1,1,0
+Methotrexate,Prednisolone,Moderate,15,1.0,8,5,0
+Promethazine,Chlorpromazine,Moderate,1,1.0,1,1,0
+Promethazine,Fluconazole,Moderate,2,1.0,0,0,0
+Promethazine,Furosemide,Moderate,5,0.6,0,0,0
+Promethazine,Gabapentin,Moderate,3,0.3333,0,0,0
+Promethazine,Hydralazine,Moderate,1,1.0,0,0,0
+Promethazine,Hydromorphone,Moderate,1,1.0,1,0,0
+Promethazine,Hydroxyzine,Moderate,1,1.0,0,0,0
+Promethazine,Insulin glargine,Moderate,1,1.0,0,0,0
+Lamotrigine,Promethazine,Moderate,2,1.0,1,0,0
+Lisinopril,Promethazine,Moderate,4,0.75,0,0,0
+Lorazepam,Promethazine,Moderate,2,1.0,0,0,0
+Meclizine,Promethazine,Moderate,1,1.0,0,0,0
+Meprobamate,Promethazine,Moderate,1,1.0,1,1,0
+Midazolam,Promethazine,Moderate,1,1.0,0,0,0
+Mirtazapine,Promethazine,Moderate,2,1.0,1,1,0
+Nitroglycerin,Promethazine,Moderate,1,1.0,0,0,0
+Olanzapine,Promethazine,Moderate,4,1.0,1,1,0
+Ondansetron,Promethazine,Moderate,2,1.0,0,0,0
+Oxazepam,Promethazine,Moderate,1,1.0,0,0,0
+Oxcarbazepine,Promethazine,Moderate,1,1.0,0,0,0
+Paroxetine,Promethazine,Moderate,1,0.0,0,0,0
+Promethazine,Quetiapine,Moderate,1,1.0,0,0,0
+Promethazine,Risperidone,Moderate,2,1.0,1,1,0
+Promethazine,Sertraline,Moderate,2,1.0,1,0,0
+Promethazine,Sulfamethoxazole,Low,2,1.0,0,0,0
+Promethazine,Temazepam,Moderate,1,0.0,0,0,0
+Promethazine,Zolpidem,Moderate,4,1.0,0,0,0
+Prednisolone,Propranolol,Moderate,1,1.0,0,0,0
+Risperidone,Ipratropium,Moderate,1,1.0,0,0,0
+Tiotropium,Trospium,Moderate,1,1.0,1,0,0
+Tiotropium,Hydroxyzine,Moderate,3,1.0,0,0,0
+Fexofenadine,Itraconazole,Low,1,1.0,0,0,0
+Prednisolone,Itraconazole,Moderate,1,1.0,0,0,0
+Prednisolone,Warfarin,Moderate,5,1.0,2,0,3
+Ketamine,Cyclizine,Moderate,1,1.0,0,0,0
+Leflunomide,Montelukast,Moderate,1,1.0,1,0,0
+Lansoprazole,Aminophylline,Low,1,1.0,0,0,0
+Leflunomide,Prednisolone,High,2,1.0,2,2,0
+Levocetirizine,Hydroxyzine,Moderate,1,1.0,0,0,0
+Lorazepam,Meclizine,Moderate,2,0.5,0,0,0
+Losartan,Pentoxifylline,Moderate,3,1.0,3,0,0
+Losartan,Prednisolone,Moderate,2,1.0,0,0,0
+Meclizine,Nitroglycerin,Low,1,0.0,1,0,0
+Meclizine,Oxybutynin,Moderate,1,1.0,0,0,0
+Mercaptopurine,Cytarabine,Moderate,4,1.0,3,3,0
+Mercaptopurine,Etoposide,Moderate,1,1.0,1,1,0
+Metoclopramide,Cyclizine,Moderate,1,1.0,0,0,0
+Pentoxifylline,Ramipril,Moderate,5,1.0,0,0,0
+Perindopril,Prednisolone,Moderate,2,1.0,0,0,0
+Piroxicam,Prednisolone,Moderate,2,1.0,2,0,0
+Prednisone,Roflumilast,Moderate,1,1.0,1,0,0
+Prednisolone,Ramipril,Moderate,4,1.0,0,0,0
+Prednisolone,Rocuronium,Moderate,1,1.0,1,0,0
+Salmeterol,Hydroxyzine,Moderate,3,1.0,0,0,0
+Prednisolone,Telmisartan,Moderate,1,1.0,1,0,0
+Prednisolone,Torasemide,Moderate,1,1.0,0,0,0
+Prednisolone,Etanercept,High,1,1.0,1,1,0
+Magnesium hydroxide,Prednisolone,Moderate,1,1.0,0,0,0
+Prednisolone,Bendroflumethiazide,Moderate,2,1.0,1,0,0
+Prednisolone,Furosemide,Moderate,3,1.0,1,0,0
+Prednisolone,Gatifloxacin,High,1,1.0,0,0,0
+Prednisolone,Indapamide,Moderate,1,1.0,0,0,0
+Prednisolone,Infliximab,High,1,1.0,0,0,0
+Magnesium oxide,Prednisolone,Low,3,1.0,0,0,0
+Furosemide,Indacaterol,Moderate,1,1.0,0,0,0
+Zidovudine,Acyclovir,Low,1,1.0,1,1,0
+Ethanol,Fentanyl,Moderate,1,1.0,1,1,0
+Tacrolimus,Famotidine,Moderate,1,1.0,0,0,0
+Rabeprazole,Fluconazole,Moderate,1,1.0,0,0,0
+Ketorolac,Diclofenac,High,1,1.0,1,1,0
+Acyclovir,Fosphenytoin,Moderate,1,1.0,1,0,0
+Tacrolimus,Acyclovir,High,1,1.0,0,0,0
+Methylprednisolone,Adalimumab,High,1,1.0,1,1,0
+Tacrolimus,Adalimumab,High,1,1.0,1,1,0
+Alprazolam,Ethanol,Moderate,1,1.0,1,1,0
+Chlorpromazine,Ethanol,Moderate,1,1.0,1,1,0
+Risperidone,Ethanol,Moderate,1,1.0,1,1,0
+Methylprednisolone,Alemtuzumab,Moderate,1,1.0,0,0,0
+Doxepin,Furosemide,Moderate,1,0.0,0,0,0
+Diclofenac,Hydrochlorothiazide,Moderate,1,1.0,1,1,0
+Metformin,Diclofenac,Moderate,4,0.75,1,1,0
+Metformin,Methylprednisolone,Moderate,1,1.0,0,0,0
+Metformin,Tacrolimus,Moderate,1,1.0,0,0,0
+Doxepin,Estradiol,Low,1,1.0,0,0,0
+Alprazolam,Fluconazole,High,2,0.5,0,0,0
+Tacrolimus,Alprazolam,Moderate,1,1.0,1,0,0
+Ketoprofen,Amikacin,Moderate,3,1.0,0,0,0
+Omeprazole,Amikacin,Moderate,3,1.0,0,0,0
+Vancomycin,Amikacin,Moderate,1,1.0,0,0,0
+Diclofenac,Amiodarone,Moderate,1,1.0,0,0,0
+Erythromycin,Amiodarone,High,1,1.0,1,1,0
+Doxepin,Amisulpride,High,1,1.0,1,1,0
+Fluconazole,Amitriptyline,Moderate,2,1.0,1,0,0
+Metronidazole,Amitriptyline,Low,1,1.0,0,0,0
+Diclofenac,Amlodipine,Moderate,2,1.0,1,0,0
+Tacrolimus,Amlodipine,Moderate,4,1.0,2,2,0
+Atorvastatin,Fluconazole,High,3,1.0,0,0,0
+Ketoconazole,Atorvastatin,High,1,1.0,0,0,0
+Erythromycin,Amoxicillin,Low,1,0.0,0,0,0
+Loperamide,Tacrolimus,High,1,1.0,1,0,0
+Bupropion,Doxepin,High,1,0.0,0,0,0
+Aprepitant,Tretinoin,Moderate,1,1.0,0,0,0
+Aripiprazole,Fluconazole,Moderate,1,1.0,0,0,0
+Arsenic trioxide,Metronidazole,Low,1,1.0,1,0,0
+Methylprednisolone,Acetylsalicylic acid,Moderate,1,1.0,0,0,0
+Omeprazole,Fluconazole,Moderate,5,0.6,0,0,0
+Omeprazole,Tacrolimus,High,1,1.0,1,0,0
+Atenolol,Doxepin,Moderate,1,1.0,0,0,0
+Methylprednisolone,Atenolol,Moderate,1,1.0,0,0,0
+Atorvastatin,Clotrimazole,Moderate,2,1.0,0,0,0
+Metronidazole,Atorvastatin,Moderate,1,1.0,0,0,0
+Atorvastatin,Tacrolimus,Moderate,1,1.0,0,0,0
+Azathioprine,Tacrolimus,Moderate,3,1.0,2,0,0
+Azithromycin,Fluconazole,Moderate,2,1.0,1,0,0
+Metronidazole,Azithromycin,Low,2,1.0,1,0,0
+Conjugated estrogens,Doxepin,Low,1,1.0,1,1,0
+Metronidazole,Isoniazid,Moderate,1,1.0,1,0,0
+Levodopa,Metronidazole,Moderate,2,1.0,1,0,1
+Linezolid,Metronidazole,Moderate,1,1.0,0,0,0
+Metronidazole,Rifampicin,Moderate,1,1.0,1,1,0
+Metronidazole,Simvastatin,Moderate,2,1.0,0,0,0
+Metronidazole,Vincristine,Moderate,1,1.0,0,0,0
+Methylprednisolone,Bosentan,Moderate,1,1.0,1,1,0
+Bromocriptine,Doxepin,Moderate,1,1.0,0,0,0
+Bumetanide,Doxepin,Moderate,1,1.0,0,0,0
+Buspirone,Fluconazole,Moderate,1,1.0,0,0,0
+Tacrolimus,Busulfan,Moderate,1,1.0,1,0,0
+Bendroflumethiazide,Diclofenac,Moderate,1,1.0,1,0,0
+Carvedilol,Diclofenac,Moderate,3,0.6667,0,0,0
+Citalopram,Diclofenac,Moderate,1,0.0,0,0,0
+Diclofenac,Enoxaparin,High,1,1.0,0,0,0
+Diclofenac,Fluoxetine,Moderate,1,1.0,0,0,0
+Diclofenac,Glyburide,Moderate,1,0.0,0,0,0
+Ketoprofen,Diclofenac,Moderate,1,1.0,1,1,0
+Lisinopril,Diclofenac,Moderate,1,0.0,0,0,0
+Losartan,Diclofenac,Moderate,2,0.5,0,0,0
+Meloxicam,Diclofenac,Moderate,1,1.0,0,0,0
+Methotrexate,Diclofenac,High,1,1.0,0,0,0
+Metoprolol,Diclofenac,Moderate,2,1.0,1,1,0
+Oxaprozin,Diclofenac,Moderate,1,1.0,1,1,0
+Paroxetine,Diclofenac,Moderate,1,1.0,1,0,0
+Fluconazole,Hydrochlorothiazide,Low,1,0.0,0,0,0
+Clotrimazole,Diltiazem,Moderate,1,1.0,0,0,0
+Diltiazem,Finasteride,Moderate,1,1.0,0,0,0
+Spironolactone,Doxepin,Moderate,3,0.6667,1,1,0
+Methylprednisolone,Spironolactone,Moderate,3,1.0,1,1,0
+Spironolactone,Tacrolimus,High,1,1.0,0,0,0
+Carvedilol,Doxepin,Moderate,1,0.0,0,0,0
+Tacrolimus,Chlordiazepoxide,Moderate,1,1.0,1,0,0
+Ciprofloxacin,Erythromycin,Moderate,1,0.0,1,1,0
+Ciprofloxacin,Fluconazole,Moderate,3,1.0,1,0,0
+Methylprednisolone,Ciprofloxacin,High,1,1.0,0,0,0
+Metronidazole,Ciprofloxacin,Low,2,1.0,0,0,0
+Tretinoin,Ciprofloxacin,Low,1,1.0,1,1,0
+Methylprednisolone,Cisplatin,Moderate,1,1.0,1,0,0
+Citalopram,Clotrimazole,Low,1,1.0,0,0,0
+Citalopram,Doxepin,High,2,0.5,0,0,0
+Lactobacillus acidophilus,Clindamycin,Moderate,1,1.0,0,0,0
+Clonazepam,Doxepin,Moderate,2,0.5,1,1,0
+Tacrolimus,Clonazepam,Moderate,1,1.0,1,0,0
+Tacrolimus,Cyclophosphamide,Moderate,2,1.0,2,0,0
+Methylprednisolone,Cyclosporine,Moderate,1,1.0,1,0,0
+Desipramine,Doxepin,Moderate,1,1.0,0,0,0
+Diazepam,Fluconazole,Moderate,1,1.0,0,0,0
+Miconazole,Diazepam,Moderate,1,1.0,0,0,0
+Digoxin,Erythromycin,Moderate,1,1.0,1,1,0
+Doxepin,Doxorubicin,Moderate,1,1.0,1,0,0
+Doxepin,Fluoxetine,High,1,1.0,1,1,0
+Doxepin,Glimepiride,Moderate,1,0.0,0,0,0
+Doxepin,Hydroxyzine,Moderate,1,1.0,0,0,0
+Levothyroxine,Doxepin,Moderate,1,1.0,0,0,0
+Olanzapine,Doxepin,Moderate,1,1.0,1,1,0
+Oxaliplatin,Doxepin,Moderate,1,0.0,1,0,0
+Prazosin,Doxepin,Moderate,1,1.0,0,0,0
+Quetiapine,Doxepin,Moderate,1,1.0,1,1,0
+Risperidone,Doxepin,Moderate,2,1.0,1,1,0
+Triazolam,Doxepin,Moderate,1,1.0,1,0,0
+Warfarin,Doxepin,Moderate,1,0.0,0,0,0
+Metronidazole,Doxorubicin,Low,1,1.0,0,0,0
+Methylprednisolone,Erythromycin,Moderate,1,1.0,1,1,0
+Prednisone,Erythromycin,Moderate,1,0.0,0,0,0
+Quinine,Erythromycin,High,1,0.0,0,0,0
+Clotrimazole,Efavirenz,Moderate,1,1.0,1,0,0
+Efavirenz,Fluconazole,High,1,1.0,1,1,0
+Metronidazole,Efavirenz,Low,1,1.0,1,0,0
+Methylprednisolone,Enalapril,Moderate,1,1.0,1,1,0
+Tacrolimus,Enalapril,Moderate,3,1.0,3,3,0
+Oxycodone,Clotrimazole,High,1,1.0,0,0,0
+Oxycodone,Fluconazole,High,2,1.0,1,0,0
+Ketoconazole,Oxycodone,High,1,1.0,1,0,0
+Losartan,Tacrolimus,Moderate,1,1.0,0,0,0
+Methylprednisolone,Naproxen,Moderate,1,1.0,0,0,0
+Methotrexate,Methylprednisolone,Moderate,3,1.0,0,0,0
+Methotrexate,Tacrolimus,High,1,1.0,1,0,0
+Pentamidine,Tacrolimus,High,1,1.0,0,0,0
+Methylprednisolone,Glimepiride,Moderate,1,1.0,0,0,0
+Lactulose,Magnesium sulfate,Moderate,1,1.0,0,0,0
+Levofloxacin,Magnesium sulfate,Moderate,1,1.0,0,0,0
+Magnesium sulfate,Prednisone,Moderate,1,1.0,0,0,0
+Sulfamethoxazole,Fluconazole,Low,1,1.0,0,0,0
+Vancomycin,Gentamicin,Moderate,1,1.0,0,0,0
+Warfarin,Fluconazole,High,2,1.0,0,0,0
+Methylprednisolone,Warfarin,Moderate,3,1.0,3,0,0
+Miconazole,Warfarin,High,2,1.0,2,0,2
+Ketoconazole,Fluconazole,Moderate,1,1.0,0,0,0
+Metronidazole,Moxifloxacin,Low,1,1.0,0,0,0
+Moxifloxacin,Tretinoin,Low,1,1.0,1,0,0
+Lansoprazole,Fluconazole,Moderate,2,1.0,0,0,0
+Levofloxacin,Calcium gluconate,Moderate,1,1.0,0,0,0
+Levofloxacin,Fluconazole,Moderate,1,1.0,0,0,0
+Levofloxacin,Methylprednisolone,High,1,1.0,0,0,0
+Levofloxacin,Metronidazole,Low,2,1.0,1,0,0
+Lisinopril,Methylprednisolone,Moderate,1,1.0,0,0,0
+Lisinopril,Tacrolimus,Moderate,1,1.0,0,0,0
+Vincristine,Dapsone,Moderate,1,1.0,0,0,0
+Methylprednisolone,Calcium carbonate,Low,1,1.0,0,0,0
+Methylprednisolone,Fluconazole,Moderate,1,1.0,0,0,0
+Methylprednisolone,Furosemide,Moderate,3,1.0,2,1,0
+Methylprednisolone,Glyburide,Moderate,1,1.0,0,0,0
+Methylprednisolone,Infliximab,High,1,1.0,1,1,0
+Lactulose,Methylprednisolone,Moderate,1,1.0,0,0,0
+Methylprednisolone,Metoprolol,Moderate,1,1.0,0,0,0
+Methylprednisolone,Rifampicin,Moderate,1,1.0,1,0,0
+Methylprednisolone,Sirolimus,Moderate,1,1.0,1,1,0
+Methylprednisolone,Tacrolimus,Moderate,2,1.0,1,1,0
+Metronidazole,Escitalopram,Low,3,1.0,1,0,1
+Metronidazole,Fluconazole,Low,6,1.0,2,0,0
+Metronidazole,Ondansetron,Low,1,1.0,1,1,0
+Metronidazole,Venlafaxine,Low,2,1.0,2,0,0
+Miconazole,Fluconazole,Moderate,1,1.0,0,0,0
+Mirtazapine,Fluconazole,Moderate,1,1.0,0,0,0
+Olanzapine,Tacrolimus,Moderate,1,1.0,0,0,0
+Pantoprazole,Fluconazole,Moderate,1,0.0,0,0,0
+Pantoprazole,Tacrolimus,Moderate,1,1.0,0,0,0
+Prednisone,Fluconazole,Moderate,5,0.6,0,0,0
+Prednisone,Tacrolimus,Moderate,8,1.0,4,1,0
+Progesterone,Fluconazole,Moderate,1,0.0,0,0,0
+Ranolazine,Tacrolimus,Moderate,1,1.0,1,0,1
+Rosuvastatin,Fluconazole,Low,1,1.0,0,0,1
+Simvastatin,Fluconazole,High,4,0.75,0,0,0
+Ketoconazole,Simvastatin,High,1,1.0,0,0,0
+Sodium bicarbonate,Tacrolimus,Moderate,1,1.0,0,0,0
+Ketoconazole,Sotalol,High,1,1.0,0,0,0
+Tacrolimus,Etoposide,Moderate,1,1.0,1,0,0
+Tacrolimus,Fludrocortisone,Moderate,1,1.0,0,0,0
+Tacrolimus,Ganciclovir,Moderate,2,1.0,2,1,0
+Tacrolimus,Glyburide,Moderate,1,1.0,0,0,0
+Tacrolimus,Insulin lispro,Moderate,1,1.0,0,0,0
+Magnesium oxide,Tacrolimus,Low,1,1.0,0,0,0
+Tacrolimus,Tobramycin,High,1,1.0,1,1,0
+Terazosin,Finasteride,Low,2,0.5,0,0,0
+Venlafaxine,Fluconazole,Moderate,1,1.0,0,0,0
+Zolpidem,Fluconazole,Moderate,2,1.0,0,0,0
+Fluconazole,Haloperidol,High,1,1.0,0,0,0
+Fluconazole,Ibrutinib,High,1,1.0,1,0,0
+Dapsone,Hydroxychloroquine,Moderate,2,1.0,2,2,0
+Albendazole,Efavirenz,Moderate,1,1.0,1,0,0
+Quinine,Alfuzosin,Moderate,1,1.0,0,0,0
+Atorvastatin,Hydroxychloroquine,Moderate,1,1.0,0,0,0
+Omeprazole,Pentamidine,Moderate,1,1.0,0,0,0
+Quinine,Bicalutamide,Moderate,1,1.0,0,0,0
+Quinine,Diltiazem,Moderate,3,1.0,0,0,0
+Clonazepam,Disulfiram,Moderate,1,1.0,0,0,0
+Valproic acid,Hydroxychloroquine,Moderate,2,1.0,2,2,0
+Omeprazole,Quinine,Low,3,0.6667,0,0,0
+Methotrexate,Hydroxychloroquine,Low,8,0.875,2,0,0
+Levofloxacin,Pentamidine,Moderate,1,1.0,0,0,0
+Olanzapine,Pentamidine,Moderate,1,1.0,0,0,0
+Pantoprazole,Pentamidine,Moderate,1,1.0,0,0,0
+Hydralazine,Hydroxychloroquine,Moderate,1,1.0,0,0,0
+Quinine,Warfarin,Moderate,4,1.0,1,0,4
+Metoprolol,Hydroxychloroquine,Low,3,0.0,0,0,0
+Lactulose,Quinine,Moderate,1,1.0,0,0,0
+Pravastatin,Hydroxychloroquine,Moderate,1,1.0,0,0,0
+Sertraline,Hydroxychloroquine,High,1,0.0,0,0,0
+Tocilizumab,Hydroxychloroquine,Moderate,1,1.0,1,0,0
+Etanercept,Hydroxychloroquine,Moderate,1,1.0,1,0,0
+Glipizide,Hydroxychloroquine,Moderate,1,0.0,0,0,0
+Hydroxychloroquine,Infliximab,Moderate,1,1.0,0,0,0
+Magnesium oxide,Hydroxychloroquine,Moderate,1,1.0,0,0,0
+Acetaminophen,Warfarin,Moderate,1,1.0,0,0,0
+Tramadol,Clopidogrel,Moderate,2,1.0,0,0,0
+Prasugrel,Tramadol,Moderate,1,0.0,0,0,0
+Sodium bicarbonate,Famotidine,Low,1,1.0,0,0,0
+Ranitidine,Warfarin,Moderate,3,1.0,1,1,0
+Rabeprazole,Clopidogrel,High,1,1.0,0,0,0
+Warfarin,Doxycycline,Moderate,1,1.0,0,0,0
+Alendronic acid,Ferrous fumarate,Moderate,1,1.0,0,0,0
+Carbamazepine,Folic acid,Moderate,1,1.0,1,0,0
+Cholestyramine,Folic acid,Moderate,1,1.0,0,0,0
+Acetylsalicylic acid,Furosemide,Low,3,1.0,1,0,0
+Warfarin,Hydrochlorothiazide,Low,3,0.6667,1,1,0
+Warfarin,Allopurinol,Moderate,8,0.375,1,0,0
+Metformin,Warfarin,Moderate,6,0.6667,2,0,0
+Potassium chloride,Amiloride,High,1,0.0,0,0,0
+Rivaroxaban,Amiodarone,Moderate,1,1.0,1,0,0
+Warfarin,Amiodarone,High,6,1.0,4,0,0
+Potassium chloride,Amitriptyline,High,1,1.0,0,0,0
+Warfarin,Amitriptyline,Moderate,1,0.0,0,0,0
+Acetylsalicylic acid,Amlodipine,Moderate,3,1.0,0,0,0
+Omega-3 fatty acids,Warfarin,Moderate,1,1.0,1,1,0
+Warfarin,Bupropion,Moderate,1,0.0,0,0,0
+Ascorbic acid,Warfarin,Low,1,1.0,1,0,0
+Atenolol,Acetylsalicylic acid,Low,1,1.0,1,1,0
+Acetylsalicylic acid,Bisoprolol,Low,4,1.0,3,0,0
+Acetylsalicylic acid,Clopidogrel,Moderate,4,1.0,4,3,0
+Acetylsalicylic acid,Cyclosporine,Moderate,1,1.0,1,0,0
+Acetylsalicylic acid,Enalapril,Moderate,2,1.0,1,0,0
+Acetylsalicylic acid,Fluoxetine,Moderate,2,1.0,2,2,0
+Acetylsalicylic acid,Heparin,Moderate,1,1.0,0,0,0
+Acetylsalicylic acid,Insulin glargine,Moderate,1,1.0,0,0,0
+Acetylsalicylic acid,Irbesartan,Moderate,1,1.0,1,1,0
+Ketoprofen,Acetylsalicylic acid,Moderate,1,1.0,1,1,0
+Lansoprazole,Acetylsalicylic acid,Low,3,1.0,2,0,0
+Lisinopril,Acetylsalicylic acid,Moderate,3,1.0,0,0,0
+Losartan,Acetylsalicylic acid,Moderate,2,1.0,2,0,0
+Magnesium oxide,Acetylsalicylic acid,Moderate,1,1.0,0,0,0
+Methotrexate,Acetylsalicylic acid,High,2,1.0,0,0,0
+Metoprolol,Acetylsalicylic acid,Low,3,1.0,1,0,0
+Naproxen,Acetylsalicylic acid,Moderate,1,1.0,0,0,0
+Nitroglycerin,Acetylsalicylic acid,Low,1,1.0,0,0,0
+Omeprazole,Acetylsalicylic acid,Low,1,1.0,0,0,0
+Pantoprazole,Acetylsalicylic acid,Low,2,1.0,0,0,0
+Prednisone,Acetylsalicylic acid,Moderate,1,1.0,0,0,0
+Ramipril,Acetylsalicylic acid,Moderate,1,1.0,0,0,0
+Risedronic acid,Acetylsalicylic acid,Moderate,1,1.0,0,0,0
+Spironolactone,Acetylsalicylic acid,Low,1,1.0,0,0,0
+Omeprazole,Iron,Moderate,9,0.5556,0,0,0
+Omeprazole,Cilostazol,High,1,1.0,0,0,0
+Omeprazole,Clopidogrel,High,5,1.0,2,0,0
+Omeprazole,Ferrous fumarate,Moderate,3,1.0,0,0,0
+Sertraline,Acetylsalicylic acid,Moderate,3,1.0,2,0,0
+Atorvastatin,Clopidogrel,Moderate,17,0.9412,8,0,0
+Atorvastatin,Ticagrelor,Low,1,1.0,1,0,0
+Atorvastatin,Warfarin,Low,4,1.0,1,0,0
+Azathioprine,Warfarin,Moderate,1,1.0,1,0,1
+Benazepril,Warfarin,Low,2,0.0,0,0,0
+Ticagrelor,Bisoprolol,Low,1,1.0,0,0,0
+Ethosuximide,Folic acid,Moderate,1,1.0,1,0,0
+Lamotrigine,Folic acid,Moderate,2,1.0,2,0,0
+Methotrexate,Folic acid,Moderate,52,0.8846,11,0,1
+Sulfamethoxazole,Folic acid,Moderate,1,1.0,1,1,0
+Sulfasalazine,Folic acid,Low,1,1.0,0,0,0
+Triamterene,Folic acid,Moderate,1,1.0,1,1,0
+Omeprazole,Cyanocobalamin,Low,3,0.6667,0,0,0
+Potassium chloride,Cyanocobalamin,Low,1,1.0,1,1,0
+Rivaroxaban,Carbamazepine,High,1,1.0,1,0,1
+Potassium chloride,Spironolactone,High,1,0.0,0,0,0
+Spironolactone,Warfarin,Low,11,0.6364,4,3,0
+Warfarin,Cefadroxil,Moderate,1,1.0,0,0,0
+Cefazolin,Heparin,Low,1,1.0,0,0,0
+Warfarin,Cephalexin,Moderate,1,1.0,0,0,0
+Warfarin,Chlordiazepoxide,Low,5,1.0,2,0,3
+Cilostazol,Amitriptyline,Moderate,1,1.0,0,0,0
+Mirtazapine,Cilostazol,Moderate,1,1.0,0,0,0
+Tizanidine,Cilostazol,Moderate,1,1.0,0,0,0
+Vitamin E,Cilostazol,Moderate,1,1.0,1,0,0
+Citalopram,Clopidogrel,Moderate,1,1.0,0,0,0
+Citalopram,Enoxaparin,Moderate,1,1.0,0,0,0
+Warfarin,Citalopram,Moderate,2,1.0,1,0,0
+Argatroban,Clopidogrel,High,1,1.0,0,0,0
+Clopidogrel,Esomeprazole,High,1,1.0,0,0,0
+Clopidogrel,Fluoxetine,High,6,1.0,6,6,0
+Clopidogrel,Ginkgo biloba,Moderate,1,1.0,1,1,0
+Clopidogrel,Heparin,Low,1,1.0,1,0,0
+Lansoprazole,Clopidogrel,Moderate,8,1.0,6,0,0
+Warfarin,Clopidogrel,High,2,1.0,1,0,0
+Rivaroxaban,Dalteparin,High,1,1.0,0,0,0
+Ramipril,Darbepoetin alfa,Low,1,1.0,0,0,0
+Thalidomide,Darbepoetin alfa,High,1,1.0,1,0,0
+Sodium bicarbonate,Digoxin,Low,1,1.0,0,0,0
+Warfarin,Dronedarone,Moderate,1,1.0,0,0,0
+Duloxetine,Enoxaparin,Moderate,1,1.0,1,0,1
+Warfarin,Duloxetine,Moderate,1,1.0,1,1,0
+Tamsulosin,Warfarin,Low,4,0.5,0,0,0
+Levothyroxine,Iron,Moderate,4,0.5,0,0,0
+Levothyroxine,Warfarin,Moderate,7,0.2857,1,0,1
+Lisinopril,Potassium chloride,High,6,0.8333,0,0,0
+Losartan,Enoxaparin,Moderate,1,1.0,0,0,0
+Losartan,Potassium chloride,High,6,0.6667,0,0,0
+Zinc sulfate,Iron,Low,1,1.0,0,0,0
+Naproxen,Enoxaparin,High,1,1.0,1,0,0
+Naproxen,Potassium chloride,Moderate,2,1.0,0,0,0
+Trazodone,Warfarin,Low,6,1.0,2,0,3
+Omeprazole,Prasugrel,Low,1,0.0,0,0,0
+Lorazepam,Sodium bicarbonate,Low,1,1.0,1,1,0
+Prednisone,Sodium bicarbonate,Low,1,1.0,0,0,0
+Ramipril,Sodium bicarbonate,Low,1,1.0,1,0,0
+Omeprazole,Warfarin,Moderate,10,0.5,0,0,0
+Methotrexate,Warfarin,Low,1,1.0,0,0,0
+Benzylpenicillin,Warfarin,Moderate,4,1.0,1,0,3
+Ribavirin,Warfarin,Moderate,1,1.0,1,0,0
+Sulfamethoxazole,Warfarin,High,1,1.0,1,1,0
+Tramadol,Warfarin,Moderate,2,1.0,0,0,0
+Potassium chloride,Insulin detemir,Low,1,1.0,0,0,0
+Enoxaparin,Ipilimumab,High,1,1.0,1,0,0
+Enoxaparin,Irbesartan,Moderate,2,1.0,0,0,0
+Warfarin,Enoxaparin,High,3,1.0,1,1,0
+Warfarin,Esomeprazole,Moderate,1,1.0,0,0,0
+Warfarin,Glipizide,Moderate,1,0.0,0,0,0
+Warfarin,Heparin,High,6,1.0,5,2,3
+Warfarin,Indapamide,Low,1,1.0,1,0,0
+Leflunomide,Warfarin,Moderate,1,1.0,1,0,0
+Levofloxacin,Warfarin,High,1,1.0,0,0,0
+Melatonin,Warfarin,Moderate,1,1.0,1,1,0
+Meloxicam,Warfarin,High,1,0.0,0,0,0
+Metolazone,Warfarin,Low,1,1.0,0,0,0
+Pantoprazole,Warfarin,Moderate,3,0.6667,1,0,0
+Pravastatin,Warfarin,Low,7,0.5714,0,0,0
+Prednisone,Warfarin,Moderate,7,1.0,2,2,0
+Sertraline,Warfarin,Moderate,1,0.0,0,0,0
+Sildenafil,Warfarin,Moderate,2,0.5,0,0,0
+Simvastatin,Warfarin,Low,11,0.8182,7,2,3
+Sulindac,Warfarin,High,1,1.0,1,1,0
+Tenecteplase,Warfarin,High,1,1.0,1,0,0
+Torasemide,Warfarin,Moderate,2,0.5,0,0,0
+Trimipramine,Warfarin,Moderate,1,1.0,1,1,0
+Venlafaxine,Warfarin,Moderate,1,1.0,0,0,0
+Mycophenolate mofetil,Sodium bicarbonate,Moderate,1,1.0,1,0,0
+Levofloxacin,Iron,Moderate,1,1.0,0,0,0
+Lisinopril,Enoxaparin,Moderate,1,1.0,0,0,0
+Lisinopril,Tenecteplase,Moderate,1,1.0,1,1,0
+Pantoprazole,Iron,Moderate,1,1.0,0,0,0
+Ramipril,Enoxaparin,Moderate,1,1.0,0,0,0
+Ramipril,Heparin,Moderate,2,1.0,2,0,0
+Peginesatide,Ramipril,Low,1,1.0,1,0,0
+Rivaroxaban,Heparin,High,1,1.0,0,0,0
+Sodium bicarbonate,Triazolam,Low,1,1.0,0,0,0
+Ticagrelor,Felodipine,Low,1,1.0,0,0,0
+Potassium chloride,Triamterene,High,1,1.0,1,1,0
+Potassium chloride,Trimipramine,High,1,1.0,1,1,0
+Enoxaparin,Heparin,High,1,1.0,0,0,0
+Potassium chloride,Insulin human,Low,1,1.0,0,0,0
+Calcium carbonate,Iron,Moderate,2,1.0,0,0,0
+Calcium carbonate,Ferrous fumarate,Moderate,1,1.0,0,0,0
+Furosemide,Iloprost,Moderate,1,1.0,0,0,0
+Nitroglycerin,Heparin,Moderate,1,1.0,0,0,0
+Vitamin E,Iron,Moderate,1,1.0,0,0,0
+Metformin,Tolbutamide,Moderate,1,1.0,0,0,0
+Calcium acetate,Amlodipine,Moderate,1,1.0,0,0,0
+Morphine,Naloxone,Moderate,1,1.0,0,0,0
+Labetalol,Calcium acetate,Moderate,1,1.0,0,0,0
+Leucovorin,Capecitabine,High,1,1.0,1,1,0
+Leucovorin,Methotrexate,Moderate,2,1.0,0,0,0
+Paricalcitol,Sevelamer,Moderate,1,1.0,0,0,0
+Leucovorin,Fluorouracil,High,8,0.75,7,6,0
+Metoclopramide,Fentanyl,Moderate,1,1.0,0,0,0
+Ondansetron,Fentanyl,High,2,1.0,1,1,0
+Acetaminophen,Dicyclomine,Low,2,1.0,0,0,0
+Acetaminophen,Ranitidine,Low,1,1.0,0,0,0
+Acetaminophen,Scopolamine,Low,1,1.0,0,0,0
+Metoclopramide,Dihydrocodeine,Moderate,1,1.0,0,0,0
+Tramadol,Granisetron,High,1,1.0,0,0,0
+Lactulose,Tramadol,Moderate,1,1.0,0,0,0
+Loperamide,Tramadol,Moderate,1,1.0,0,0,0
+Metoclopramide,Tramadol,High,2,1.0,0,0,0
+Naltrexone,Tramadol,High,1,1.0,1,0,0
+Ondansetron,Tramadol,High,3,0.6667,0,0,0
+Famotidine,Glipizide,Moderate,1,0.0,0,0,0
+Famotidine,Hydroxyzine,Moderate,1,0.0,0,0,0
+Famotidine,Itraconazole,Moderate,1,1.0,0,0,0
+Methadone,Famotidine,Moderate,1,0.0,0,0,0
+Mirtazapine,Famotidine,Moderate,1,1.0,0,0,0
+Ondansetron,Famotidine,Moderate,2,0.5,0,0,0
+Ranitidine,Alendronic acid,Low,3,1.0,2,0,0
+Ranitidine,Calcium carbonate,Low,3,1.0,0,0,0
+Ranitidine,Cyclosporine,Low,1,1.0,1,0,0
+Ranitidine,Duloxetine,Low,1,1.0,0,0,0
+Ranitidine,Glimepiride,Moderate,1,1.0,0,0,0
+Ranitidine,Glipizide,Moderate,1,1.0,0,0,0
+Magnesium hydroxide,Ranitidine,Low,1,1.0,0,0,0
+Metformin,Ranitidine,Moderate,6,1.0,1,1,0
+Naproxen,Ranitidine,Moderate,1,1.0,0,0,0
+Pazopanib,Ranitidine,High,1,1.0,1,0,0
+Pemetrexed,Ranitidine,Moderate,1,1.0,1,0,0
+Ranitidine,Rivastigmine,Moderate,1,1.0,0,0,0
+Doxycycline,Amoxicillin,Moderate,2,1.0,2,0,0
+Calcium carbonate,Doxycycline,Moderate,1,1.0,1,0,0
+Doxycycline,Hydrochlorothiazide,Low,1,0.0,0,0,0
+Doxycycline,Indapamide,Low,1,1.0,0,0,0
+Methotrexate,Doxycycline,Moderate,2,0.5,0,0,0
+Spironolactone,Doxycycline,Low,1,1.0,1,0,0
+Ketorolac,Metformin,Moderate,1,0.0,0,0,0
+Nifedipine,Simvastatin,Moderate,1,1.0,0,0,0
+Methylphenidate,Bupropion,High,1,1.0,0,0,0
+Trastuzumab emtansine,Clarithromycin,Moderate,1,1.0,1,0,0
+Calcium carbonate,Alendronic acid,Moderate,2,1.0,2,0,0
+Cholecalciferol,Cholestyramine,Moderate,1,1.0,0,0,0
+Cholecalciferol,Ergocalciferol,High,1,1.0,1,1,0
+Cholecalciferol,Hydrochlorothiazide,Moderate,1,1.0,1,1,0
+Magnesium oxide,Cholecalciferol,Moderate,1,1.0,0,0,0
+Metolazone,Cholecalciferol,Moderate,1,1.0,0,0,0
+Bisacodyl,Furosemide,Moderate,1,1.0,0,0,0
+Dronabinol,Gabapentin,Moderate,2,0.5,0,0,0
+Lactulose,Alfuzosin,Moderate,1,1.0,0,0,0
+Loperamide,Alfuzosin,Moderate,1,1.0,0,0,0
+Calcium carbonate,Hydrochlorothiazide,Moderate,2,1.0,1,1,0
+Calcium citrate,Hydrochlorothiazide,Moderate,1,0.0,0,0,0
+Dexlansoprazole,Hydrochlorothiazide,Moderate,1,0.0,0,0,0
+Ergocalciferol,Hydrochlorothiazide,Moderate,1,1.0,1,1,0
+Glimepiride,Hydrochlorothiazide,Moderate,1,0.0,0,0,0
+Glipizide,Hydrochlorothiazide,Moderate,5,0.4,0,0,0
+Glyburide,Hydrochlorothiazide,Moderate,2,0.5,0,0,0
+Hydrochlorothiazide,Hyoscyamine,Low,1,1.0,0,0,0
+Lansoprazole,Hydrochlorothiazide,Moderate,1,1.0,0,0,0
+Metformin,Hydrochlorothiazide,Moderate,9,0.4444,1,0,0
+Omeprazole,Hydrochlorothiazide,Moderate,12,0.5833,0,0,0
+Pantoprazole,Hydrochlorothiazide,Moderate,1,1.0,1,1,0
+Prednisone,Hydrochlorothiazide,Moderate,7,0.7143,1,1,0
+Allopurinol,Amoxicillin,Low,1,1.0,0,0,0
+Metformin,Aripiprazole,Moderate,1,1.0,1,0,0
+Metformin,Bendroflumethiazide,Moderate,1,1.0,1,0,0
+Metformin,Captopril,Moderate,2,1.0,0,0,0
+Metformin,Cephalexin,Moderate,1,0.0,0,0,0
+Metformin,Digoxin,Moderate,3,1.0,0,0,0
+Metformin,Enalapril,Moderate,4,0.75,0,0,0
+Metformin,Estradiol,Moderate,2,0.5,0,0,0
+Metformin,Etodolac,Moderate,1,1.0,0,0,0
+Metformin,Everolimus,Moderate,1,1.0,1,0,0
+Metformin,Furosemide,Moderate,14,0.7857,0,0,0
+Metformin,Garlic,Low,1,1.0,0,0,0
+Metformin,Glimepiride,Moderate,3,0.3333,0,0,0
+Metformin,Glipizide,Moderate,21,0.4286,0,0,0
+Metformin,Glyburide,Moderate,9,0.8889,0,0,0
+Metformin,Indapamide,Moderate,4,1.0,0,0,0
+Metformin,Insulin detemir,Moderate,1,1.0,0,0,0
+Metformin,Insulin glargine,Moderate,3,1.0,0,0,0
+Metformin,Itraconazole,Low,1,1.0,0,0,0
+Levofloxacin,Metformin,Moderate,2,1.0,0,0,0
+Levothyroxine,Metformin,Moderate,17,0.5882,1,0,0
+Meloxicam,Metformin,Moderate,2,0.5,0,0,0
+Metformin,Midodrine,Low,1,1.0,0,0,0
+Metformin,Morphine,Moderate,2,0.5,0,0,0
+Metformin,Naproxen,Moderate,3,1.0,0,0,0
+Metformin,Octreotide,Moderate,1,1.0,0,0,0
+Metformin,Olanzapine,Moderate,1,1.0,0,0,0
+Metformin,Pemetrexed,Moderate,1,1.0,1,0,0
+Metformin,Perindopril,Moderate,5,1.0,0,0,0
+Metformin,Phentermine,Moderate,1,1.0,0,0,0
+Metformin,Prednisone,Moderate,6,0.8333,1,0,0
+Metformin,Quinapril,Moderate,2,0.0,0,0,0
+Metformin,Ranolazine,Moderate,1,1.0,0,0,0
+Metformin,Spironolactone,Moderate,10,0.7,1,0,0
+Metformin,Thioridazine,Moderate,1,1.0,0,0,0
+Metformin,Trimethoprim,Moderate,1,1.0,0,0,0
+Metformin,Trospium,Moderate,1,1.0,1,0,0
+Metformin,Vancomycin,Moderate,2,1.0,1,0,0
+Metformin,Verapamil,Moderate,2,0.0,0,0,0
+Metformin,Ziprasidone,Moderate,1,1.0,1,1,0
+Pioglitazone,Insulin glargine,Moderate,1,1.0,0,0,0
+Pioglitazone,Thioridazine,Moderate,1,1.0,0,0,0
+Prednisone,Estradiol,Moderate,1,1.0,0,0,0
+Bupropion,Alprazolam,Moderate,1,0.0,0,0,0
+Alprazolam,Dronabinol,Moderate,1,1.0,0,0,0
+Omeprazole,Alprazolam,Moderate,2,0.0,0,0,0
+Prednisone,Alprazolam,Low,3,0.6667,0,0,0
+Ondansetron,Sumatriptan,High,1,1.0,0,0,0
+Amphotericin B,Itraconazole,Low,2,1.0,2,2,0
+Methotrexate,Amphotericin B,Moderate,1,1.0,1,1,0
+Micafungin,Amphotericin B,Moderate,1,1.0,1,1,0
+Voriconazole,Amphotericin B,Low,1,1.0,1,1,0
+Bupropion,Amiloride,Moderate,1,1.0,0,0,0
+Prednisone,Amiloride,Moderate,1,0.0,0,0,0
+Levofloxacin,Amiodarone,High,2,0.5,0,0,0
+Magnesium hydroxide,Amiodarone,Moderate,1,1.0,0,0,0
+Simvastatin,Amiodarone,High,2,1.0,0,0,0
+Amitriptyline,Glipizide,Moderate,2,0.0,0,0,0
+Levofloxacin,Amitriptyline,Moderate,1,1.0,0,0,0
+Metoclopramide,Amitriptyline,Moderate,1,1.0,0,0,0
+Morphine,Amitriptyline,Moderate,1,1.0,1,0,1
+Ondansetron,Amitriptyline,High,1,0.0,0,0,0
+Bupropion,Amlodipine,Moderate,2,0.5,0,0,0
+Calcium carbonate,Amlodipine,Moderate,2,1.0,0,0,0
+Calcium citrate,Amlodipine,Moderate,1,0.0,0,0,0
+Dronabinol,Amlodipine,Moderate,1,0.0,0,0,0
+Morphine,Amlodipine,Moderate,4,0.5,0,0,0
+Prednisone,Amlodipine,Moderate,11,0.6364,4,0,0
+Simvastatin,Amlodipine,High,23,0.7391,6,0,0
+Benazepril,Glyburide,Moderate,1,1.0,0,0,0
+Metformin,Benazepril,Moderate,1,1.0,0,0,0
+Valsartan,Insulin detemir,Moderate,1,1.0,0,0,0
+Clarithromycin,Amoxicillin,Low,5,1.0,0,0,0
+Omeprazole,Anagrelide,Moderate,2,0.0,0,0,0
+Prednisone,Anakinra,Moderate,1,1.0,0,0,0
+Dicyclomine,Hyoscyamine,Moderate,1,1.0,0,0,0
+Digoxin,Hyoscyamine,Low,1,1.0,0,0,0
+Morphine,Hyoscyamine,Moderate,1,1.0,0,0,0
+Testosterone,Glipizide,Moderate,2,1.0,0,0,0
+Ondansetron,Propofol,Moderate,1,1.0,1,0,0
+Palonosetron,Propofol,Moderate,1,1.0,1,1,0
+Loperamide,Mirtazapine,Moderate,1,1.0,0,0,0
+Loperamide,Nefazodone,High,1,1.0,0,0,0
+Loperamide,Ondansetron,Moderate,2,1.0,0,0,0
+Loperamide,Oxaliplatin,Moderate,1,1.0,0,0,0
+Loperamide,Tolterodine,Moderate,1,1.0,0,0,0
+Loperamide,Vandetanib,Moderate,1,1.0,1,0,0
+Fenofibrate,Glimepiride,Moderate,2,0.5,0,0,0
+Fenofibrate,Glyburide,Moderate,1,1.0,0,0,0
+Lansoprazole,Fenofibrate,Moderate,1,1.0,0,0,0
+Omeprazole,Fenofibrate,Moderate,1,1.0,0,0,0
+Pantoprazole,Fenofibrate,Moderate,1,1.0,0,0,0
+Simvastatin,Fenofibrate,High,1,1.0,0,0,0
+Aripiprazole,Bupropion,High,1,1.0,1,1,0
+Bumetanide,Bupropion,Moderate,1,1.0,0,0,0
+Bupropion,Carvedilol,Moderate,1,0.0,0,0,0
+Bupropion,Citalopram,High,2,1.0,2,1,0
+Bupropion,Clonazepam,Moderate,2,0.5,0,0,0
+Bupropion,Cyclobenzaprine,High,1,1.0,0,0,0
+Bupropion,Diazepam,Moderate,1,1.0,0,0,0
+Bupropion,Duloxetine,High,1,0.0,1,0,0
+Bupropion,Fluoxetine,High,3,1.0,2,1,0
+Bupropion,Furosemide,Moderate,2,0.0,0,0,0
+Lisinopril,Bupropion,Moderate,1,0.0,0,0,0
+Lorazepam,Bupropion,Moderate,1,1.0,0,0,0
+Losartan,Bupropion,Moderate,1,0.0,0,0,0
+Metolazone,Bupropion,Moderate,1,1.0,0,0,0
+Oxycodone,Bupropion,High,1,1.0,0,0,0
+Prednisone,Bupropion,High,1,1.0,0,0,0
+Propranolol,Bupropion,Moderate,1,1.0,0,0,0
+Spironolactone,Bupropion,Moderate,3,0.3333,0,0,0
+Temazepam,Bupropion,Moderate,1,1.0,0,0,0
+Aprepitant,Doxorubicin,Moderate,1,1.0,1,0,0
+Aprepitant,Etoposide,Moderate,1,1.0,1,0,0
+Aprepitant,Quetiapine,Moderate,2,1.0,0,0,0
+Mesalazine,Methotrexate,Moderate,1,1.0,0,0,0
+Aripiprazole,Glipizide,Moderate,1,1.0,1,0,0
+Aripiprazole,Insulin human,Moderate,1,1.0,1,0,0
+Aripiprazole,Insulin detemir,Moderate,1,1.0,1,0,0
+Aripiprazole,Insulin glargine,Moderate,2,1.0,1,0,0
+Levofloxacin,Aripiprazole,Moderate,1,1.0,1,0,0
+Morphine,Atenolol,Moderate,1,0.0,0,0,0
+Morphine,Baclofen,High,3,1.0,3,3,0
+Morphine,Carvedilol,Moderate,1,1.0,0,0,0
+Morphine,Clonidine,Moderate,3,1.0,2,0,0
+Morphine,Cyclobenzaprine,High,1,1.0,0,0,0
+Morphine,Diazepam,High,1,1.0,0,0,1
+Morphine,Dicyclomine,Moderate,1,1.0,0,0,0
+Morphine,Diltiazem,Moderate,2,0.5,0,0,0
+Morphine,Dronabinol,Moderate,1,0.0,0,0,0
+Morphine,Gabapentin,High,2,0.5,1,0,0
+Morphine,Granisetron,Moderate,1,1.0,0,0,0
+Morphine,Hydroxyzine,High,1,0.0,0,0,0
+Morphine,Isosorbide mononitrate,Moderate,2,1.0,0,0,0
+Ketamine,Morphine,Moderate,2,1.0,1,0,0
+Lisinopril,Morphine,Moderate,3,0.6667,1,0,0
+Losartan,Morphine,Moderate,1,1.0,1,0,0
+Methadone,Morphine,High,2,0.5,1,1,0
+Metoclopramide,Morphine,Moderate,1,1.0,0,0,0
+Metolazone,Morphine,Moderate,1,1.0,1,0,0
+Midazolam,Morphine,Moderate,2,0.5,0,0,0
+Morphine,Olanzapine,High,1,1.0,0,0,1
+Morphine,Ondansetron,Moderate,5,0.8,0,0,0
+Morphine,Oxycodone,High,5,0.8,0,0,0
+Morphine,Risperidone,High,1,1.0,1,0,0
+Morphine,Scopolamine,Moderate,1,1.0,0,0,0
+Morphine,Sildenafil,Moderate,1,0.0,0,0,0
+Morphine,Trazodone,Moderate,2,1.0,1,0,0
+Morphine,Venlafaxine,Moderate,1,1.0,0,0,1
+Morphine,Verapamil,Low,1,0.0,0,0,0
+Atorvastatin,Omeprazole,Moderate,12,0.75,2,0,0
+Omeprazole,Bendroflumethiazide,Moderate,4,1.0,3,0,0
+Omeprazole,Bumetanide,Moderate,2,1.0,0,0,0
+Omeprazole,Carboplatin,Moderate,1,0.0,1,0,0
+Omeprazole,Cisplatin,Moderate,2,1.0,2,0,0
+Omeprazole,Citalopram,High,5,1.0,0,0,0
+Omeprazole,Clarithromycin,Low,3,1.0,3,0,0
+Omeprazole,Clonazepam,Moderate,5,0.8,0,0,0
+Omeprazole,Diazepam,Moderate,8,0.75,2,2,1
+Omeprazole,Estazolam,Moderate,1,0.0,0,0,0
+Omeprazole,Furosemide,Moderate,21,0.4286,0,0,0
+Omeprazole,Indapamide,Moderate,3,1.0,2,2,0
+Omeprazole,Isosorbide mononitrate,Low,3,1.0,0,0,0
+Levothyroxine,Omeprazole,Moderate,20,0.55,2,0,0
+Lovastatin,Omeprazole,Moderate,5,0.4,0,0,0
+Metolazone,Omeprazole,Moderate,2,1.0,1,0,0
+Midazolam,Omeprazole,Moderate,1,0.0,0,0,0
+Omeprazole,Oxcarbazepine,Moderate,2,0.5,0,0,0
+Omeprazole,Rifampicin,Moderate,1,1.0,1,0,0
+Omeprazole,Simvastatin,Moderate,31,0.8065,4,1,0
+Atenolol,Calcium carbonate,Moderate,1,1.0,0,0,0
+Atenolol,Glimepiride,Moderate,2,1.0,0,0,0
+Atenolol,Glipizide,Moderate,1,1.0,0,0,0
+Atenolol,Glyburide,Moderate,1,1.0,0,0,0
+Atenolol,Prednisone,Moderate,7,0.7143,0,0,0
+Atenolol,Sucralfate,Low,1,1.0,1,0,0
+Lansoprazole,Atorvastatin,Moderate,14,1.0,3,2,0
+Atorvastatin,Pantoprazole,Moderate,3,1.0,0,0,0
+Atorvastatin,Simvastatin,Moderate,2,1.0,1,1,0
+Atropine,Oxycodone,Moderate,1,1.0,0,0,0
+Azithromycin,Clarithromycin,Moderate,1,1.0,1,1,0
+Azithromycin,Simvastatin,Moderate,1,1.0,0,0,0
+Balsalazide,Glipizide,Moderate,1,1.0,0,0,0
+Phenobarbital,Pyridoxine,Moderate,1,1.0,0,0,0
+Rosuvastatin,Ezetimibe,Moderate,2,1.0,0,0,0
+Prednisone,Benazepril,Moderate,3,1.0,0,0,0
+Lactulose,Bicalutamide,Moderate,1,1.0,0,0,0
+Magnesium hydroxide,Bicalutamide,Moderate,1,1.0,0,0,0
+Bendroflumethiazide,Bisacodyl,Moderate,1,1.0,0,0,0
+Bisacodyl,Clozapine,Moderate,1,1.0,1,0,0
+Bisacodyl,Haloperidol,Moderate,1,1.0,0,0,0
+Bisacodyl,Irinotecan,Moderate,2,0.5,2,0,0
+Mirtazapine,Bisacodyl,Moderate,1,1.0,0,0,0
+Ondansetron,Bisacodyl,Moderate,2,1.0,0,0,0
+Oxaliplatin,Bisacodyl,Moderate,1,1.0,1,0,0
+Prednisone,Bisacodyl,Moderate,1,1.0,0,0,0
+Prochlorperazine,Bisacodyl,Moderate,1,1.0,0,0,0
+Simvastatin,Bortezomib,Moderate,1,1.0,0,0,0
+Bumetanide,Insulin human,Moderate,1,1.0,1,1,0
+Bumetanide,Insulin detemir,Moderate,1,1.0,0,0,0
+Bumetanide,Insulin glargine,Moderate,1,1.0,0,0,0
+Pantoprazole,Bumetanide,Moderate,2,0.5,0,0,0
+Canagliflozin,Insulin detemir,Moderate,1,1.0,1,0,0
+Levothyroxine,Canagliflozin,Moderate,1,1.0,1,0,0
+Prednisone,Carbamazepine,Moderate,2,1.0,2,2,0
+Levodopa,Trospium,Moderate,1,1.0,0,0,0
+Pantoprazole,Carboplatin,Moderate,1,1.0,0,0,0
+Prednisone,Diltiazem,Moderate,3,1.0,0,0,0
+Simvastatin,Diltiazem,High,5,1.0,2,0,1
+Lactulose,Spironolactone,Moderate,2,1.0,0,0,0
+Potassium gluconate,Spironolactone,High,1,1.0,1,0,0
+Prednisone,Spironolactone,Moderate,2,1.0,1,0,0
+Carvedilol,Glimepiride,Moderate,1,0.0,0,0,0
+Carvedilol,Glipizide,Moderate,1,0.0,0,0,0
+Carvedilol,Insulin detemir,Moderate,1,1.0,0,0,0
+Magnesium oxide,Carvedilol,Low,1,1.0,0,0,0
+Prednisone,Carvedilol,Moderate,2,1.0,0,0,0
+Pantoprazole,Cefuroxime,Moderate,2,1.0,2,1,0
+Prednisone,Certolizumab pegol,High,1,1.0,1,0,0
+Pantoprazole,Cetuximab,Moderate,2,1.0,2,0,0
+Prednisone,Cholestyramine,Moderate,2,0.5,1,0,0
+Simvastatin,Cholestyramine,Moderate,1,0.0,0,0,0
+Cimetidine,Docetaxel,Moderate,1,1.0,1,1,0
+Ciprofloxacin,Clarithromycin,Moderate,1,1.0,1,1,0
+Magnesium oxide,Ciprofloxacin,Moderate,1,1.0,0,0,0
+Metoclopramide,Ciprofloxacin,Low,1,1.0,0,0,0
+Omeprazole,Ciprofloxacin,Low,4,1.0,0,0,0
+Ondansetron,Ciprofloxacin,Moderate,2,1.0,0,0,0
+Prednisone,Ciprofloxacin,High,1,1.0,0,0,0
+Simvastatin,Ciprofloxacin,Moderate,1,1.0,0,0,0
+Lansoprazole,Cisplatin,Moderate,2,1.0,2,0,0
+Prednisone,Cisplatin,Moderate,1,1.0,1,1,0
+Citalopram,Glimepiride,Moderate,1,0.0,0,0,0
+Citalopram,Glipizide,Moderate,1,0.0,0,0,0
+Citalopram,Glyburide,Moderate,1,1.0,0,0,0
+Citalopram,Insulin glargine,Moderate,1,1.0,0,0,0
+Lansoprazole,Citalopram,High,1,1.0,0,0,0
+Levofloxacin,Citalopram,High,1,1.0,0,0,0
+Metoclopramide,Citalopram,Moderate,1,1.0,0,0,0
+Ondansetron,Citalopram,High,1,1.0,0,0,0
+Repaglinide,Citalopram,Moderate,2,1.0,2,0,0
+Lisinopril,Potassium citrate,High,1,0.0,0,0,0
+Methotrexate,Potassium citrate,Low,1,1.0,0,0,0
+Clarithromycin,Esomeprazole,Low,1,1.0,1,0,0
+Lansoprazole,Clarithromycin,Moderate,1,1.0,1,1,0
+Moxifloxacin,Clarithromycin,High,1,1.0,1,1,0
+Prednisone,Clarithromycin,Moderate,1,1.0,1,0,0
+Rifabutin,Clarithromycin,Moderate,1,1.0,1,1,0
+Magnesium oxide,Clonazepam,Low,1,0.0,0,0,0
+Magnesium oxide,Gabapentin,Low,3,0.3333,0,0,0
+Magnesium oxide,Glimepiride,Moderate,2,1.0,0,0,0
+Magnesium oxide,Glipizide,Moderate,1,0.0,0,0,0
+Labetalol,Magnesium oxide,Low,1,1.0,0,0,0
+Levothyroxine,Magnesium oxide,Moderate,2,0.5,0,0,0
+Lorazepam,Magnesium oxide,Low,2,0.5,0,0,0
+Magnesium oxide,Metoprolol,Low,1,0.0,0,0,0
+Magnesium oxide,Nadolol,Low,1,1.0,0,0,0
+Calcium carbonate,Clonazepam,Low,1,1.0,0,0,0
+Clonidine,Glipizide,Moderate,2,0.5,0,0,0
+Clonidine,Glyburide,Moderate,1,1.0,0,0,0
+Prednisone,Clonidine,Moderate,1,1.0,0,0,0
+Levofloxacin,Prochlorperazine,Moderate,1,1.0,0,0,0
+Ondansetron,Prochlorperazine,Moderate,2,1.0,0,0,0
+Ondansetron,Crizotinib,High,1,1.0,1,0,0
+Scopolamine,Cyclobenzaprine,Moderate,1,1.0,0,0,0
+Ondansetron,Cyclophosphamide,Low,1,1.0,1,0,0
+Danazol,Glipizide,Moderate,1,0.0,0,0,0
+Simvastatin,Danazol,High,1,1.0,0,0,0
+Lisinopril,Metformin,Moderate,28,0.5714,1,0,0
+Ondansetron,Daunorubicin,Moderate,1,1.0,1,0,0
+Calcium carbonate,Diazepam,Low,4,1.0,0,0,0
+Metoclopramide,Diazepam,Moderate,5,1.0,2,2,1
+Prednisone,Diazepam,Low,4,0.75,2,1,0
+Dicyclomine,Hydroxyzine,Moderate,1,1.0,0,0,0
+Mepenzolate,Dicyclomine,Moderate,1,1.0,0,0,0
+Metolazone,Dicyclomine,Low,1,1.0,0,0,0
+Topiramate,Dicyclomine,High,1,1.0,0,0,0
+Magnesium oxide,Digoxin,Low,2,1.0,0,0,0
+Omeprazole,Digoxin,Moderate,1,1.0,0,0,0
+Pantoprazole,Digoxin,Moderate,2,1.0,0,0,0
+Prednisone,Digoxin,Moderate,3,0.6667,0,0,0
+Methadone,Ondansetron,High,1,0.0,0,0,0
+Vancomycin,Dopamine,Moderate,1,1.0,1,0,0
+Ondansetron,Doxorubicin,Moderate,5,1.0,5,0,0
+Oxycodone,Dronabinol,Moderate,1,1.0,0,0,0
+Ropinirole,Dronabinol,Moderate,1,1.0,0,0,0
+Tamsulosin,Dronabinol,Moderate,1,1.0,0,0,0
+Simvastatin,Dronedarone,High,4,1.0,4,0,0
+Calcium carbonate,Duloxetine,Low,1,1.0,1,1,0
+Omeprazole,Duloxetine,Low,1,0.0,1,0,0
+Ondansetron,Duloxetine,High,1,1.0,1,1,0
+Pantoprazole,Duloxetine,Low,2,1.0,1,0,0
+Lactulose,Efavirenz,Moderate,1,1.0,0,0,1
+Metformin,Niacin,Moderate,3,0.3333,0,0,0
+Enalapril,Glipizide,Moderate,2,1.0,0,0,0
+Prednisone,Enalapril,Moderate,4,1.0,3,1,0
+Metoclopramide,Oxycodone,Moderate,1,1.0,0,0,0
+Ondansetron,Oxycodone,Moderate,3,1.0,0,0,0
+Levothyroxine,Esomeprazole,Moderate,1,1.0,0,0,0
+Levothyroxine,Glimepiride,Moderate,4,1.0,0,0,0
+Levothyroxine,Glipizide,Moderate,3,0.6667,1,0,0
+Levothyroxine,Glyburide,Moderate,2,0.5,0,0,0
+Levothyroxine,Insulin detemir,Moderate,1,1.0,0,0,0
+Levothyroxine,Insulin glargine,Moderate,1,1.0,0,0,0
+Lansoprazole,Levothyroxine,Moderate,6,1.0,0,0,0
+Levothyroxine,Pantoprazole,Moderate,13,0.6923,0,0,0
+Levothyroxine,Phentermine,Moderate,1,1.0,0,0,0
+Levothyroxine,Simvastatin,Low,23,0.5652,0,0,1
+Levothyroxine,Sucralfate,Low,2,0.0,0,0,0
+Metformin,Ramipril,Moderate,6,1.0,1,0,0
+Metoprolol,Glipizide,Moderate,6,0.6667,0,0,0
+Metoprolol,Glyburide,Moderate,3,0.3333,0,0,0
+Prednisone,Zinc sulfate,Low,1,1.0,0,0,0
+Sirolimus,Zinc sulfate,Low,1,1.0,0,0,0
+Nadolol,Prednisone,Moderate,1,1.0,0,0,0
+Lansoprazole,Naproxen,Moderate,1,1.0,0,0,0
+Levofloxacin,Naproxen,Moderate,1,1.0,0,0,0
+Naproxen,Omeprazole,Moderate,4,1.0,1,0,0
+Naproxen,Pantoprazole,Moderate,3,0.6667,2,0,0
+Pazopanib,Esomeprazole,High,1,1.0,1,0,0
+Naproxen,Prednisone,Moderate,3,1.0,0,0,0
+Naproxen,Vancomycin,Moderate,1,1.0,1,0,0
+Palonosetron,Sevoflurane,Moderate,1,1.0,1,1,0
+Niacin,Glimepiride,Moderate,1,1.0,0,0,0
+Niacin,Glipizide,Moderate,1,0.0,0,0,0
+Niacin,Simvastatin,High,3,1.0,1,0,0
+Fluoxetine,Insulin human,Moderate,1,1.0,0,0,0
+Metoclopramide,Olanzapine,High,1,1.0,0,0,0
+Omeprazole,Trazodone,Low,4,1.0,1,0,0
+Ondansetron,Trazodone,High,2,1.0,1,1,0
+Omeprazole,Fluvoxamine,Moderate,1,0.0,0,0,0
+Omeprazole,Isosorbide dinitrate,Low,1,1.0,0,0,0
+Nitroglycerin,Omeprazole,Low,1,1.0,0,0,0
+Omeprazole,Glimepiride,Low,3,0.6667,0,0,0
+Methotrexate,Omeprazole,High,9,1.0,4,2,2
+Lansoprazole,Methotrexate,High,2,1.0,0,0,0
+Methotrexate,Pantoprazole,High,4,0.75,1,0,0
+Methotrexate,Prednisone,Moderate,22,0.8636,3,2,0
+Methotrexate,Simvastatin,Moderate,2,1.0,1,0,0
+Methotrexate,Sulfasalazine,Moderate,4,1.0,1,0,0
+Panitumumab,Pantoprazole,Moderate,1,1.0,1,0,0
+Furosemide,Glimepiride,Moderate,3,0.6667,0,0,0
+Lisinopril,Glimepiride,Moderate,4,0.5,0,0,0
+Metoprolol,Glimepiride,Moderate,2,0.0,0,0,0
+Prednisone,Glimepiride,Moderate,3,0.3333,0,0,0
+Sotalol,Glimepiride,Moderate,2,1.0,0,0,0
+Metformin,Norepinephrine,Moderate,1,1.0,0,0,0
+Metformin,Torasemide,Moderate,1,1.0,0,0,0
+Piperacillin,Vancomycin,High,1,1.0,0,0,0
+Metoclopramide,Risperidone,High,1,1.0,0,0,0
+Ondansetron,Risperidone,Moderate,1,1.0,0,0,0
+Lisinopril,Sitagliptin,Moderate,1,1.0,0,0,0
+Ramipril,Sitagliptin,Moderate,1,1.0,0,0,0
+Magnesium hydroxide,Naproxen,Low,1,1.0,0,0,0
+Vancomycin,Furosemide,Moderate,2,1.0,0,0,0
+Lactobacillus acidophilus,Vancomycin,Moderate,1,1.0,0,0,0
+Mycophenolate mofetil,Vancomycin,Moderate,1,1.0,0,0,0
+Sirolimus,Vancomycin,High,1,1.0,0,0,0
+Tobramycin,Vancomycin,Moderate,1,1.0,0,0,0
+Fluoxetine,Insulin detemir,Moderate,2,1.0,0,0,0
+Furosemide,Insulin detemir,Moderate,1,1.0,0,0,0
+Lisinopril,Insulin detemir,Moderate,1,1.0,0,0,0
+Metolazone,Insulin detemir,Moderate,1,1.0,0,0,0
+Furosemide,Insulin glargine,Moderate,1,1.0,0,0,0
+Labetalol,Insulin glargine,Moderate,1,1.0,0,0,0
+Lisinopril,Insulin glargine,Moderate,2,1.0,0,0,0
+Olanzapine,Insulin glargine,Moderate,1,1.0,0,0,0
+Sitagliptin,Insulin glargine,Moderate,1,1.0,0,0,0
+Thioridazine,Insulin glargine,Moderate,1,1.0,0,0,0
+Furosemide,Insulin glulisine,Moderate,1,1.0,1,0,0
+Prednisone,Hydralazine,Moderate,1,0.0,0,0,0
+Pantoprazole,Itraconazole,Moderate,1,1.0,1,1,0
+Prednisone,Itraconazole,Moderate,2,1.0,0,0,0
+Simvastatin,Itraconazole,High,1,1.0,0,0,0
+Modafinil,Pantoprazole,Moderate,1,0.0,0,0,0
+Mycophenolate mofetil,Calcium carbonate,Moderate,1,1.0,1,1,0
+Mycophenolic acid,Calcium carbonate,Moderate,1,1.0,1,1,0
+Nabumetone,Prednisone,Moderate,1,1.0,0,0,0
+Labetalol,Prednisone,Moderate,4,1.0,0,0,0
+Lansoprazole,Escitalopram,Moderate,1,1.0,0,0,0
+Lansoprazole,Furosemide,Moderate,1,1.0,0,0,0
+Lansoprazole,Simvastatin,Moderate,7,0.8571,1,0,0
+Leflunomide,Prednisone,High,7,0.8571,2,1,0
+Levofloxacin,Indomethacin,Moderate,1,1.0,0,0,0
+Levofloxacin,Melphalan,Low,1,1.0,0,0,0
+Levofloxacin,Prednisone,High,2,1.0,1,0,0
+Lisinopril,Calcium carbonate,Low,1,0.0,0,0,0
+Lisinopril,Glipizide,Moderate,3,1.0,0,0,0
+Lisinopril,Glyburide,Moderate,5,0.6,0,0,0
+Lisinopril,Insulin human,Moderate,2,1.0,1,1,0
+Lisinopril,Insulin lispro,Moderate,1,1.0,0,0,0
+Lisinopril,Magnesium oxide,Low,2,1.0,0,0,0
+Lisinopril,Prednisone,Moderate,11,0.6364,0,0,0
+Lorazepam,Calcium carbonate,Low,1,1.0,1,0,0
+Lorazepam,Metoclopramide,Moderate,4,1.0,2,2,1
+Losartan,Insulin lispro,Moderate,1,1.0,0,0,0
+Losartan,Prednisone,Moderate,12,0.75,0,0,0
+Lovastatin,Pantoprazole,Moderate,1,1.0,0,0,0
+Lovastatin,Simvastatin,Moderate,1,0.0,0,0,0
+Simvastatin,Vincristine,Moderate,1,1.0,0,0,0
+Meloxicam,Glipizide,Moderate,1,1.0,0,0,0
+Meloxicam,Prednisone,Moderate,3,0.6667,2,2,0
+Metoclopramide,Ifosfamide,Moderate,1,1.0,1,0,0
+Metoclopramide,Midazolam,Moderate,1,1.0,0,0,0
+Metoclopramide,Oxazepam,Moderate,1,1.0,0,0,0
+Metoclopramide,Sertraline,Moderate,1,1.0,0,0,0
+Metoclopramide,Thalidomide,Moderate,1,1.0,1,0,0
+Metolazone,Insulin human,Moderate,1,1.0,0,0,0
+Metoprolol,Calcium carbonate,Moderate,1,1.0,0,0,0
+Metoprolol,Calcium citrate,Moderate,1,0.0,0,0,0
+Metoprolol,Insulin lispro,Moderate,1,1.0,0,0,0
+Metoprolol,Prednisone,Moderate,12,0.6667,2,0,0
+Lactulose,Mirtazapine,Moderate,1,1.0,0,0,0
+Mirtazapine,Ondansetron,High,1,1.0,0,0,0
+Lactulose,Furosemide,Moderate,1,1.0,0,0,0
+Lactulose,Granisetron,Moderate,1,1.0,0,0,0
+Lactulose,Indapamide,Moderate,2,1.0,2,0,0
+Lactulose,Magnesium oxide,Low,1,1.0,0,0,0
+Lactulose,Ondansetron,Moderate,1,1.0,0,0,0
+Lactulose,Prednisone,Moderate,1,1.0,1,0,0
+Octreotide,Glyburide,Moderate,1,1.0,0,0,0
+Olanzapine,Ondansetron,Moderate,1,1.0,0,0,0
+Olanzapine,Pioglitazone,Moderate,1,1.0,0,0,0
+Olanzapine,Sitagliptin,Moderate,1,1.0,0,0,0
+Olmesartan,Prednisone,Moderate,1,1.0,1,0,0
+Omeprazole,Glipizide,Low,6,0.5,0,0,0
+Ondansetron,Eribulin,Moderate,1,1.0,1,0,0
+Ondansetron,Hydromorphone,Moderate,1,1.0,0,0,0
+Ondansetron,Hydroxyzine,Moderate,2,0.5,0,0,0
+Ondansetron,Oxaliplatin,Moderate,3,1.0,2,0,0
+Ondansetron,Sertraline,High,2,1.0,0,0,0
+Ondansetron,Thalidomide,Moderate,1,1.0,1,0,0
+Ondansetron,Venlafaxine,High,1,1.0,0,0,0
+Oxaliplatin,Granisetron,Moderate,1,1.0,1,0,0
+Oxaliplatin,Simvastatin,Moderate,1,1.0,1,0,0
+Oxcarbazepine,Pantoprazole,Moderate,1,1.0,0,0,0
+Pantoprazole,Erlotinib,High,1,1.0,1,0,0
+Pantoprazole,Furosemide,Moderate,12,0.6667,2,1,0
+Pantoprazole,Rifampicin,Moderate,1,1.0,1,1,0
+Pantoprazole,Simvastatin,Moderate,5,0.6,1,1,0
+Posaconazole,Esomeprazole,Moderate,1,1.0,0,0,0
+Pravastatin,Simvastatin,Moderate,1,1.0,1,0,0
+Prednisone,Calcium carbonate,Low,7,1.0,3,2,0
+Prednisone,Etanercept,High,1,1.0,0,0,0
+Prednisone,Furosemide,Moderate,12,0.5833,2,2,0
+Prednisone,Glipizide,Moderate,2,1.0,0,0,0
+Prednisone,Glyburide,Moderate,1,1.0,0,0,0
+Prednisone,Infliximab,High,1,1.0,1,0,0
+Prednisone,Insulin lispro,Moderate,1,1.0,0,0,0
+Lactobacillus acidophilus,Prednisone,Moderate,2,1.0,1,1,0
+Magnesium hydroxide,Prednisone,Moderate,1,1.0,0,0,0
+Magnesium oxide,Prednisone,Low,3,0.3333,0,0,0
+Prednisone,Ramipril,Moderate,2,1.0,1,0,0
+Prednisone,Sirolimus,Moderate,5,1.0,3,2,1
+Prednisone,Sulindac,Moderate,1,1.0,0,0,0
+Prednisone,Terazosin,Moderate,3,0.0,0,0,0
+Prednisone,Thalidomide,High,3,1.0,2,2,0
+Prednisone,Triamterene,Moderate,1,1.0,1,1,0
+Prednisone,Vitamin E,Low,1,0.0,0,0,0
+Ramipril,Calcium carbonate,Low,1,1.0,1,0,0
+Ramipril,Saxagliptin,Moderate,2,1.0,1,0,0
+Sirolimus,Insulin lispro,Moderate,1,1.0,0,0,1
+Rosuvastatin,Calcium carbonate,Moderate,1,1.0,0,0,0
+Rosuvastatin,Gemfibrozil,High,1,0.0,0,0,0
+Sertraline,Glipizide,Moderate,1,1.0,1,0,0
+Simvastatin,Esomeprazole,Moderate,1,1.0,0,0,0
+Simvastatin,Thalidomide,Moderate,1,1.0,1,0,0
+Simvastatin,Ustekinumab,Moderate,1,1.0,1,0,0
+Sitagliptin,Furosemide,Moderate,1,1.0,0,0,0
+Sitagliptin,Thioridazine,Moderate,1,1.0,0,0,0
+Sucralfate,Calcium carbonate,Moderate,1,1.0,1,0,0
+Tapentadol,Granisetron,High,1,1.0,0,0,0
+Magnesium hydroxide,Temazepam,Low,1,1.0,0,0,0
+Magnesium gluconate,Ergocalciferol,Moderate,1,1.0,0,0,0
+Esomeprazole,Furosemide,Moderate,3,1.0,0,0,0
+Etodolac,Glyburide,Moderate,2,1.0,0,0,0
+Magnesium oxide,Fludrocortisone,Low,1,1.0,0,0,0
+Furosemide,Glipizide,Moderate,4,0.5,0,0,0
+Furosemide,Insulin human,Moderate,1,1.0,0,0,0
+Furosemide,Insulin lispro,Moderate,2,1.0,1,0,0
+Gemfibrozil,Glipizide,Moderate,2,1.0,0,0,0
+Lamivudine,Methotrexate,Moderate,1,1.0,0,0,0
+Paclitaxel,Carboplatin,Moderate,13,1.0,10,9,0
+Paclitaxel,Cisplatin,Moderate,5,1.0,5,4,0
+Paclitaxel,Docetaxel,Moderate,6,1.0,5,5,0
+Paclitaxel,Doxorubicin,Moderate,4,1.0,2,2,0
+Paclitaxel,Eribulin,Moderate,2,1.0,2,2,0
+Paclitaxel,Etoposide,Moderate,2,1.0,2,2,0
+Paclitaxel,Fluvastatin,Moderate,1,1.0,0,0,0
+Paclitaxel,Gemcitabine,Moderate,2,1.0,1,1,0
+Lapatinib,Paclitaxel,Moderate,2,1.0,2,2,0
+Oxaliplatin,Paclitaxel,Moderate,1,1.0,1,1,0
+Paclitaxel,Spironolactone,Moderate,2,1.0,2,0,0
+Paclitaxel,Topotecan,Moderate,1,1.0,1,1,0
+Paclitaxel,Trastuzumab,Moderate,2,1.0,2,2,0
+Paclitaxel,Vinorelbine,Moderate,1,1.0,1,1,0
+Methotrexate,Acetaminophen,Moderate,2,1.0,0,0,0
+Tramadol,Celecoxib,Moderate,1,1.0,1,1,0
+Tramadol,Epirubicin,Moderate,2,1.0,2,0,0
+Oxaliplatin,Tramadol,Moderate,2,1.0,1,0,0
+Adalimumab,Cyclosporine,High,1,1.0,1,1,0
+Adalimumab,Etanercept,High,1,1.0,1,1,0
+Methotrexate,Adalimumab,High,1,1.0,1,1,0
+Bortezomib,Alemtuzumab,Moderate,1,1.0,1,1,0
+Mycophenolate mofetil,Alemtuzumab,Moderate,1,1.0,1,1,0
+Rituximab,Alemtuzumab,Moderate,1,1.0,1,1,0
+Cyclosporine,Furosemide,Moderate,1,1.0,1,0,0
+Azathioprine,Ganciclovir,Moderate,1,1.0,0,0,0
+Bortezomib,Ganciclovir,Moderate,1,1.0,1,1,0
+Busulfan,Ganciclovir,Moderate,1,1.0,1,0,0
+Cyclophosphamide,Ganciclovir,Moderate,1,1.0,1,0,0
+Capecitabine,Gemcitabine,Moderate,1,1.0,1,1,0
+Carboplatin,Gemcitabine,Moderate,1,1.0,1,1,0
+Cisplatin,Gemcitabine,Low,8,1.0,8,7,0
+Cyclophosphamide,Gemcitabine,Moderate,2,1.0,2,2,0
+Denosumab,Gemcitabine,Moderate,1,1.0,1,1,0
+Docetaxel,Gemcitabine,Moderate,2,1.0,2,2,0
+Doxorubicin,Gemcitabine,Moderate,3,1.0,2,2,0
+Bicalutamide,Alfuzosin,Moderate,1,1.0,0,0,0
+Cyclophosphamide,Hydrochlorothiazide,Moderate,1,1.0,1,0,0
+Methotrexate,Hydrochlorothiazide,Moderate,1,1.0,0,0,0
+Cyclophosphamide,Allopurinol,Moderate,3,1.0,0,0,0
+Enzalutamide,Amiodarone,High,1,1.0,1,0,0
+Etanercept,Amiodarone,Moderate,1,1.0,1,0,0
+Methotrexate,Amiodarone,Moderate,1,1.0,0,0,0
+Doxorubicin,Amisulpride,High,1,1.0,1,0,0
+Etanercept,Amlodipine,Moderate,1,1.0,1,0,0
+Everolimus,Amlodipine,Moderate,1,1.0,1,0,0
+Thalidomide,Amlodipine,Moderate,1,1.0,1,0,0
+Tocilizumab,Amlodipine,Moderate,1,1.0,1,0,0
+Ustekinumab,Amlodipine,Moderate,1,1.0,1,0,0
+Leflunomide,Atorvastatin,High,2,1.0,1,0,0
+Methotrexate,Benazepril,Moderate,1,1.0,0,0,0
+Losartan,Celecoxib,Moderate,1,1.0,0,0,0
+Methotrexate,Celecoxib,Moderate,2,1.0,0,0,0
+Carvedilol,Anagrelide,Moderate,2,0.0,0,0,0
+Citalopram,Anagrelide,High,1,0.0,0,0,0
+Paroxetine,Anagrelide,Moderate,1,1.0,0,0,0
+Propafenone,Anagrelide,High,1,0.0,1,0,0
+Thalidomide,Anagrelide,Moderate,1,0.0,0,0,0
+Trazodone,Anagrelide,High,1,0.0,0,0,0
+Etanercept,Anakinra,High,1,1.0,0,0,0
+Tamoxifen,Anastrozole,Moderate,2,1.0,2,1,0
+Levosalbutamol,Arsenic trioxide,Moderate,1,1.0,1,0,0
+Arsenic trioxide,Moxifloxacin,High,1,1.0,1,0,0
+Atorvastatin,Carboplatin,Moderate,1,0.0,1,0,0
+Atorvastatin,Ipilimumab,Moderate,1,1.0,1,0,0
+Methotrexate,Atorvastatin,Moderate,2,1.0,0,0,0
+Pazopanib,Axitinib,Moderate,1,1.0,1,1,0
+Azathioprine,Belimumab,Moderate,1,1.0,1,1,0
+Azathioprine,Cyclophosphamide,Moderate,2,1.0,2,0,0
+Azathioprine,Cyclosporine,Moderate,1,1.0,1,1,0
+Azathioprine,Enalapril,Moderate,3,1.0,2,0,0
+Azathioprine,Infliximab,High,2,1.0,2,0,0
+Methotrexate,Azathioprine,Low,4,1.0,2,2,0
+Mycophenolate mofetil,Azathioprine,Moderate,4,1.0,4,3,0
+Azathioprine,Rituximab,Moderate,3,1.0,3,3,0
+Bendamustine,Cyclophosphamide,Moderate,2,1.0,2,1,0
+Bendamustine,Doxorubicin,Moderate,2,1.0,2,1,0
+Bendamustine,Epirubicin,Moderate,1,1.0,1,0,0
+Bendamustine,Fludarabine,Moderate,1,1.0,1,1,0
+Sunitinib,Bevacizumab,High,1,1.0,1,1,0
+Bleomycin,Carboplatin,Moderate,1,1.0,1,1,0
+Bleomycin,Cisplatin,Moderate,1,1.0,1,1,0
+Bleomycin,Cyclophosphamide,Moderate,2,1.0,2,2,0
+Bleomycin,Dacarbazine,Moderate,1,1.0,0,0,0
+Bleomycin,Doxorubicin,Moderate,1,1.0,1,1,0
+Bleomycin,Etoposide,Moderate,1,1.0,1,1,0
+Methotrexate,Bleomycin,Moderate,1,1.0,1,0,0
+Vinblastine,Bleomycin,Moderate,1,1.0,0,0,0
+Bortezomib,Diazepam,Low,1,1.0,0,0,0
+Bortezomib,Fludarabine,Moderate,1,1.0,0,0,0
+Melphalan,Bortezomib,Low,2,1.0,1,0,0
+Methotrexate,Bortezomib,Moderate,1,1.0,0,0,0
+Thalidomide,Bortezomib,Moderate,1,1.0,1,0,0
+Bosentan,Cyclophosphamide,Moderate,1,1.0,1,1,0
+Busulfan,Cyclophosphamide,Moderate,10,1.0,5,5,0
+Busulfan,Cytarabine,Moderate,1,1.0,1,1,0
+Busulfan,Decitabine,Moderate,1,1.0,1,0,0
+Busulfan,Filgrastim,Moderate,1,1.0,0,0,0
+Busulfan,Fludarabine,Moderate,4,1.0,2,1,0
+Busulfan,Imatinib,Moderate,2,1.0,2,0,0
+Busulfan,Itraconazole,Moderate,1,1.0,1,0,0
+Melphalan,Busulfan,Moderate,1,1.0,0,0,0
+Methotrexate,Busulfan,Moderate,8,1.0,4,2,0
+Cabazitaxel,Enzalutamide,Moderate,1,1.0,1,1,0
+Capecitabine,Cisplatin,Moderate,3,1.0,3,3,0
+Capecitabine,Fluorouracil,Moderate,3,1.0,3,3,0
+Oxaliplatin,Capecitabine,Moderate,7,1.0,7,7,0
+Vinorelbine,Capecitabine,Moderate,1,1.0,1,1,0
+Sirolimus,Carbamazepine,High,2,1.0,2,2,0
+Carboplatin,Ciprofloxacin,Low,1,1.0,1,0,0
+Carboplatin,Cisplatin,Moderate,5,1.0,3,3,0
+Carboplatin,Cyclophosphamide,Moderate,3,1.0,3,3,0
+Carboplatin,Denosumab,Moderate,1,1.0,1,1,0
+Carboplatin,Docetaxel,Moderate,8,1.0,6,5,0
+Carboplatin,Doxorubicin,Moderate,2,1.0,2,2,0
+Carboplatin,Epirubicin,Moderate,1,1.0,1,1,0
+Carboplatin,Etoposide,Moderate,4,1.0,4,4,0
+Carboplatin,Fluorouracil,Moderate,4,1.0,3,2,0
+Carboplatin,Fluvastatin,Moderate,1,1.0,0,0,0
+Carboplatin,Ifosfamide,Moderate,1,1.0,1,1,0
+Topotecan,Carboplatin,High,1,1.0,1,1,0
+Thalidomide,Carfilzomib,Moderate,1,1.0,1,0,0
+Spironolactone,Cyclosporine,Moderate,1,1.0,1,0,0
+Spironolactone,Irinotecan,Moderate,3,0.3333,3,0,0
+Methotrexate,Certolizumab pegol,High,1,1.0,1,0,0
+Cetuximab,Cisplatin,Moderate,4,1.0,4,4,0
+Cetuximab,Fluorouracil,Moderate,1,1.0,1,1,0
+Oxaliplatin,Cetuximab,Moderate,1,1.0,1,1,0
+Chlorambucil,Ciprofloxacin,Low,1,1.0,1,0,0
+Ciprofloxacin,Cyclophosphamide,Low,1,1.0,0,0,0
+Ciprofloxacin,Cytarabine,Low,1,1.0,1,1,0
+Ciprofloxacin,Docetaxel,Moderate,1,1.0,1,0,0
+Ciprofloxacin,Epirubicin,Moderate,2,1.0,1,0,0
+Ciprofloxacin,Etoposide,Low,1,1.0,1,1,0
+Ciprofloxacin,Idarubicin,Moderate,1,1.0,1,1,0
+Melphalan,Ciprofloxacin,Low,1,1.0,0,0,0
+Methotrexate,Ciprofloxacin,Moderate,1,1.0,0,0,0
+Thalidomide,Ciprofloxacin,Moderate,1,1.0,0,0,0
+Cisplatin,Cyclophosphamide,Moderate,3,1.0,3,3,0
+Cisplatin,Cytarabine,Moderate,2,1.0,2,2,0
+Cisplatin,Docetaxel,Moderate,5,1.0,4,3,0
+Cisplatin,Doxorubicin,Moderate,4,1.0,3,3,0
+Cisplatin,Epirubicin,Moderate,4,1.0,4,4,0
+Cisplatin,Eribulin,Moderate,1,1.0,1,1,0
+Cisplatin,Etoposide,Moderate,6,1.0,4,3,0
+Cisplatin,Fluorouracil,Moderate,8,1.0,6,5,0
+Cisplatin,Ifosfamide,Moderate,3,1.0,3,3,0
+Melphalan,Cisplatin,Moderate,1,1.0,1,1,0
+Methotrexate,Cisplatin,Moderate,3,1.0,1,0,0
+Oxaliplatin,Cisplatin,Moderate,1,1.0,1,1,0
+Vinblastine,Cisplatin,Moderate,2,1.0,1,0,0
+Vincristine,Cisplatin,Moderate,1,1.0,1,1,0
+Citalopram,Epirubicin,High,1,1.0,1,0,0
+Rituximab,Cladribine,High,2,1.0,2,2,0
+Clofarabine,Cytarabine,Moderate,1,1.0,1,1,0
+Prochlorperazine,Doxorubicin,Moderate,1,1.0,1,0,0
+Prochlorperazine,Epirubicin,Moderate,1,1.0,1,0,0
+Oxaliplatin,Prochlorperazine,Moderate,1,1.0,1,0,0
+Crizotinib,Cyclophosphamide,Moderate,1,1.0,1,1,0
+Bendroflumethiazide,Cyclophosphamide,Moderate,1,1.0,0,0,0
+Cyclophosphamide,Cytarabine,Moderate,5,1.0,4,4,0
+Cyclophosphamide,Daunorubicin,Moderate,1,1.0,1,1,0
+Cyclophosphamide,Denosumab,Moderate,1,1.0,1,1,0
+Cyclophosphamide,Digoxin,Moderate,1,1.0,0,0,0
+Cyclophosphamide,Doxorubicin,Low,14,1.0,10,10,0
+Cyclophosphamide,Etoposide,Moderate,6,1.0,5,5,0
+Cyclophosphamide,Filgrastim,Moderate,2,1.0,1,0,0
+Cyclophosphamide,Fluorouracil,Moderate,3,1.0,2,2,0
+Cyclophosphamide,Ifosfamide,Moderate,1,1.0,1,1,0
+Cyclophosphamide,Imatinib,Moderate,5,1.0,5,0,0
+Melphalan,Cyclophosphamide,Moderate,3,1.0,2,2,0
+Pegfilgrastim,Cyclophosphamide,Moderate,1,1.0,1,0,0
+Tamoxifen,Cyclophosphamide,Moderate,3,1.0,3,2,0
+Thalidomide,Cyclophosphamide,High,1,1.0,1,0,0
+Cyclosporine,Etanercept,High,1,1.0,1,1,0
+Cyclosporine,Etoposide,Moderate,1,1.0,1,1,0
+Cyclosporine,Infliximab,High,1,1.0,0,0,0
+Methotrexate,Cyclosporine,Moderate,3,1.0,3,3,0
+Mycophenolate mofetil,Cyclosporine,Moderate,3,1.0,3,2,0
+Pravastatin,Cyclosporine,High,1,1.0,1,0,0
+Trametinib,Dabrafenib,Moderate,1,1.0,1,1,0
+Daclatasvir,Etoposide,Moderate,1,1.0,1,1,0
+Dactinomycin,Ifosfamide,Moderate,1,1.0,1,1,0
+Cytarabine,Daunorubicin,Moderate,3,1.0,1,1,0
+Daunorubicin,Etoposide,Moderate,1,1.0,0,0,0
+Daunorubicin,Fludarabine,Moderate,1,1.0,1,0,0
+Daunorubicin,Idarubicin,Moderate,1,1.0,0,0,0
+Methotrexate,Daunorubicin,Moderate,1,1.0,1,1,0
+Decitabine,Filgrastim,Moderate,1,1.0,1,0,0
+Denosumab,Docetaxel,Moderate,1,1.0,1,1,0
+Denosumab,Epirubicin,Moderate,1,1.0,1,1,0
+Denosumab,Everolimus,Moderate,2,1.0,2,0,0
+Trastuzumab,Denosumab,Moderate,2,1.0,2,0,0
+Thalidomide,Diazepam,Moderate,1,1.0,1,0,0
+Methadone,Doxorubicin,High,1,1.0,1,0,0
+Leuprolide,Methadone,High,1,1.0,0,0,0
+Methadone,Pazopanib,High,1,1.0,1,0,0
+Methadone,Tamoxifen,High,1,1.0,0,0,0
+Docetaxel,Doxorubicin,Moderate,1,1.0,1,1,0
+Docetaxel,Epirubicin,Moderate,1,1.0,1,1,0
+Docetaxel,Eribulin,Moderate,1,1.0,1,1,0
+Docetaxel,Etoposide,Moderate,1,1.0,1,1,0
+Docetaxel,Fluorouracil,Moderate,2,1.0,2,0,0
+Docetaxel,Ifosfamide,Moderate,1,1.0,1,1,0
+Lapatinib,Docetaxel,Moderate,1,1.0,1,1,0
+Oxaliplatin,Docetaxel,Moderate,2,1.0,1,1,0
+Vinorelbine,Docetaxel,Moderate,1,1.0,1,1,0
+Cytarabine,Doxorubicin,Moderate,1,1.0,1,1,0
+Doxorubicin,Epirubicin,Moderate,1,1.0,0,0,0
+Doxorubicin,Etoposide,Low,2,1.0,2,2,0
+Doxorubicin,Fluorouracil,Moderate,2,1.0,2,2,0
+Doxorubicin,Fluoxetine,Moderate,1,1.0,1,0,0
+Doxorubicin,Ifosfamide,Moderate,1,1.0,1,1,0
+Melphalan,Doxorubicin,Low,1,1.0,1,1,0
+Methotrexate,Doxorubicin,Moderate,4,1.0,3,2,0
+Olanzapine,Doxorubicin,Moderate,1,1.0,1,0,0
+Pegfilgrastim,Doxorubicin,Moderate,2,1.0,1,1,0
+Quetiapine,Doxorubicin,Moderate,1,1.0,1,0,0
+Risperidone,Doxorubicin,Moderate,1,1.0,1,0,0
+Sertraline,Doxorubicin,Moderate,1,1.0,1,0,0
+Sorafenib,Doxorubicin,Moderate,1,1.0,1,1,0
+Tamoxifen,Doxorubicin,Moderate,4,1.0,4,3,0
+Topotecan,Doxorubicin,Moderate,1,1.0,1,1,0
+Trastuzumab,Doxorubicin,High,1,1.0,1,1,0
+Vinblastine,Doxorubicin,Low,2,1.0,2,1,0
+Vincristine,Doxorubicin,Low,11,1.0,9,9,0
+Dronedarone,Ibrutinib,High,1,1.0,1,0,0
+Methotrexate,Duloxetine,Moderate,1,1.0,0,0,0
+Methotrexate,Enalapril,Moderate,2,1.0,1,0,0
+Oxycodone,Thalidomide,Moderate,1,1.0,0,0,0
+Leuprolide,Imipramine,Moderate,1,1.0,0,0,0
+Leuprolide,Risperidone,Moderate,1,1.0,0,0,0
+Leflunomide,Lisinopril,High,1,1.0,0,0,0
+Leflunomide,Losartan,Moderate,2,1.0,1,0,0
+Methotrexate,Naproxen,High,2,1.0,0,0,0
+Methotrexate,Niacin,Moderate,1,1.0,0,0,0
+Trazodone,Enzalutamide,Moderate,1,1.0,1,0,0
+Methotrexate,Oseltamivir,Moderate,1,1.0,0,0,0
+Methotrexate,Cytarabine,Moderate,6,1.0,4,4,0
+Methotrexate,Dacarbazine,Moderate,1,1.0,1,0,0
+Methotrexate,Epirubicin,Moderate,1,1.0,1,0,0
+Methotrexate,Etanercept,High,6,1.0,6,4,0
+Methotrexate,Etoposide,Moderate,3,1.0,3,2,0
+Methotrexate,Fluorouracil,Moderate,2,1.0,2,2,0
+Methotrexate,Ganciclovir,Moderate,1,1.0,0,0,0
+Methotrexate,Gemcitabine,Moderate,2,1.0,2,1,0
+Methotrexate,Idarubicin,Moderate,1,1.0,0,0,0
+Methotrexate,Imatinib,Moderate,6,1.0,6,4,0
+Methotrexate,Infliximab,High,2,1.0,0,0,0
+Methotrexate,Itraconazole,Moderate,1,1.0,1,1,0
+Labetalol,Methotrexate,Moderate,1,1.0,0,0,0
+Leflunomide,Methotrexate,High,2,1.0,1,1,0
+Lisinopril,Methotrexate,Moderate,7,0.8571,0,0,0
+Meloxicam,Methotrexate,High,4,1.0,1,1,0
+Melphalan,Methotrexate,Moderate,5,1.0,0,0,0
+Methotrexate,Pegfilgrastim,Moderate,1,1.0,1,1,0
+Methotrexate,Posaconazole,Moderate,1,1.0,0,0,0
+Methotrexate,Pravastatin,Moderate,1,1.0,0,0,0
+Methotrexate,Ramipril,Moderate,1,1.0,0,0,0
+Methotrexate,Tocilizumab,Moderate,5,1.0,5,1,0
+Methotrexate,Trimethoprim,High,1,1.0,1,1,0
+Methotrexate,Valaciclovir,Moderate,1,1.0,1,0,0
+Methotrexate,Vinblastine,Moderate,3,1.0,2,1,0
+Methotrexate,Vincristine,Moderate,3,1.0,1,1,0
+Methotrexate,Vitamin E,Moderate,1,1.0,1,0,0
+Panitumumab,Irinotecan,High,1,1.0,1,1,0
+Oxaliplatin,Panitumumab,Moderate,1,1.0,1,1,0
+Perindopril,Epirubicin,Moderate,3,1.0,3,0,0
+Trastuzumab,Epirubicin,High,1,1.0,1,0,0
+Rituximab,Etanercept,High,1,1.0,1,0,0
+Rituximab,Infliximab,High,1,1.0,1,0,0
+Pegfilgrastim,Rituximab,Moderate,2,1.0,1,0,0
+Rituximab,Tocilizumab,High,3,1.0,3,3,0
+Tamoxifen,Goserelin,Moderate,1,1.0,1,1,0
+Mycophenolic acid,Sulfamethoxazole,Moderate,1,1.0,1,1,0
+Furosemide,Irinotecan,Moderate,1,0.0,1,0,0
+Oxaliplatin,Irinotecan,Moderate,10,0.9,9,8,0
+Vitamin E,Irinotecan,Moderate,1,0.0,1,0,0
+Moxifloxacin,Epirubicin,High,1,1.0,1,1,0
+Moxifloxacin,Gemtuzumab ozogamicin,Low,1,1.0,1,0,0
+Moxifloxacin,Thalidomide,Moderate,1,1.0,0,0,0
+Mycophenolate mofetil,Sirolimus,Moderate,1,1.0,1,1,0
+Lactobacillus acidophilus,Mycophenolic acid,Moderate,1,1.0,1,1,0
+Lapatinib,Eribulin,Moderate,2,1.0,2,2,0
+Lapatinib,Letrozole,Moderate,2,1.0,2,1,0
+Leflunomide,Etanercept,High,1,1.0,1,1,0
+Leflunomide,Meloxicam,High,1,1.0,1,1,0
+Leflunomide,Sulindac,High,1,1.0,0,0,0
+Lenalidomide,Ibrutinib,Moderate,1,1.0,1,1,0
+Lisinopril,Epirubicin,Moderate,1,1.0,1,0,0
+Lisinopril,Sirolimus,Moderate,1,1.0,0,0,1
+Vincristine,Epirubicin,Moderate,1,1.0,0,0,0
+Vincristine,Etoposide,Low,1,1.0,1,1,0
+Pegfilgrastim,Vincristine,Moderate,2,1.0,1,0,0
+Thalidomide,Vincristine,High,1,1.0,0,0,0
+Vincristine,Vitamin E,Moderate,1,1.0,0,0,0
+Melphalan,Cytarabine,Moderate,2,1.0,1,1,0
+Melphalan,Etoposide,Moderate,2,1.0,1,1,0
+Melphalan,Fludarabine,Moderate,9,1.0,0,0,0
+Melphalan,Gemcitabine,Moderate,1,1.0,1,1,0
+Melphalan,Idarubicin,Moderate,1,1.0,0,0,0
+Melphalan,Thalidomide,High,3,1.0,2,2,0
+Oxaliplatin,Epirubicin,Moderate,1,1.0,1,1,0
+Oxaliplatin,Fluorouracil,Moderate,19,1.0,19,16,0
+Oxaliplatin,Gemcitabine,Moderate,1,1.0,1,1,0
+Pasireotide,Everolimus,Moderate,1,1.0,1,1,0
+Pazopanib,Everolimus,Moderate,1,1.0,1,1,0
+Pazopanib,Sorafenib,Moderate,1,1.0,1,1,0
+Pazopanib,Sunitinib,Moderate,1,1.0,1,1,0
+Pegfilgrastim,Vinblastine,Moderate,1,1.0,1,1,0
+Pravastatin,Etanercept,Moderate,1,1.0,1,0,0
+Ranolazine,Sirolimus,Moderate,1,1.0,1,0,1
+Sirolimus,Tobramycin,High,1,1.0,0,0,0
+Sirolimus,Valaciclovir,High,1,1.0,1,1,0
+Rifampicin,Epirubicin,Moderate,1,1.0,1,1,0
+Sorafenib,Sunitinib,Moderate,1,1.0,1,1,0
+Thalidomide,Zoledronic acid,Moderate,1,1.0,1,0,0
+Tocilizumab,Infliximab,High,1,1.0,1,0,0
+Vinorelbine,Eribulin,Moderate,1,1.0,1,1,0
+Vinorelbine,Gemcitabine,Moderate,2,1.0,2,2,0
+Vinorelbine,Ifosfamide,Moderate,2,1.0,2,2,0
+Epirubicin,Eribulin,Moderate,1,1.0,1,0,0
+Epirubicin,Ethambutol,Moderate,1,1.0,1,1,0
+Epirubicin,Filgrastim,Moderate,1,1.0,1,0,0
+Epirubicin,Fluorouracil,Moderate,3,1.0,3,1,0
+Epirubicin,Gemcitabine,Moderate,1,1.0,1,1,0
+Cytarabine,Etoposide,Moderate,5,1.0,4,4,0
+Etoposide,Fludarabine,Moderate,2,1.0,1,0,0
+Etoposide,Fluorouracil,Moderate,1,1.0,1,0,0
+Etoposide,Gemcitabine,Low,1,1.0,1,1,0
+Etoposide,Idarubicin,Moderate,2,1.0,1,1,0
+Etoposide,Ifosfamide,Moderate,1,1.0,1,1,0
+Topotecan,Etoposide,Moderate,1,1.0,1,1,0
+Filgrastim,Fludarabine,Moderate,1,1.0,1,0,0
+Filgrastim,Gemcitabine,Moderate,1,1.0,0,0,0
+Cytarabine,Fludarabine,Moderate,2,1.0,1,0,0
+Fludarabine,Idarubicin,Moderate,2,1.0,1,0,0
+Fluorouracil,Gemcitabine,Moderate,2,1.0,2,2,0
+Fluorouracil,Ifosfamide,Moderate,1,1.0,1,0,0
+Vitamin E,Fluorouracil,Moderate,1,0.0,1,0,0
+Cytarabine,Gemcitabine,Moderate,1,1.0,1,1,0
+Gemcitabine,Ifosfamide,Moderate,1,1.0,1,1,0
+Vinblastine,Gemcitabine,Moderate,1,1.0,1,0,0
+Cytarabine,Idarubicin,Moderate,4,1.0,2,2,0
+Vinblastine,Dacarbazine,Moderate,1,1.0,0,0,0
+Oxytocin,Tramadol,Moderate,1,1.0,1,1,0
+Levothyroxine,Estradiol,Moderate,2,1.0,0,0,0
+Levothyroxine,Amiodarone,Moderate,4,0.5,0,0,0
+Levothyroxine,Amitriptyline,Moderate,3,1.0,1,0,0
+Oxytocin,Propofol,Moderate,1,1.0,1,1,0
+Levothyroxine,Atenolol,Low,13,0.3846,0,0,0
+Levothyroxine,Bisoprolol,Low,5,1.0,1,0,0
+Carvedilol,Cinacalcet,Moderate,1,1.0,0,0,0
+Levothyroxine,Carvedilol,Low,4,0.25,0,0,0
+Levothyroxine,Ciprofloxacin,Moderate,1,1.0,0,0,0
+Levothyroxine,Digoxin,Moderate,2,1.0,0,0,0
+Oxytocin,Droperidol,High,1,1.0,1,1,0
+Levothyroxine,Fluoxetine,Low,1,0.0,0,0,0
+Labetalol,Levothyroxine,Low,2,0.5,0,0,0
+Levothyroxine,Lovastatin,Low,2,0.5,0,0,0
+Levothyroxine,Metoprolol,Low,17,0.4118,1,0,0
+Levothyroxine,Nadolol,Low,3,0.6667,0,0,0
+Levothyroxine,Propranolol,Low,1,1.0,0,0,0
+Levothyroxine,Sotalol,Low,1,0.0,0,0,0
+Levothyroxine,Trazodone,Low,6,0.6667,0,0,0
+Labetalol,Fludrocortisone,Moderate,1,1.0,0,0,0
+Metoprolol,Glucagon,Low,1,1.0,0,0,0
+Midodrine,Fludrocortisone,Moderate,1,1.0,0,0,0
+Oxytocin,Rocuronium,Moderate,1,1.0,1,1,0
